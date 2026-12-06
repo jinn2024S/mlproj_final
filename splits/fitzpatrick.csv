@@ -1,0 +1,1044 @@
+image_id,diagnosis,dx,ham_matched,label,fitzpatrick_scale,skin_group,path
+b39695f246374fd531122d6f8e238359,dermatofibroma,df,True,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/b39695f246374fd531122d6f8e238359.jpg
+68528c33db3fc238d183b5d2c14d6f75,melanoma,mel,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/68528c33db3fc238d183b5d2c14d6f75.jpg
+1f2489a044a3e3de6bb33af5359e267b,squamous cell carcinoma,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/1f2489a044a3e3de6bb33af5359e267b.jpg
+8e14a3fe5101161017215ce4bc75be54,mycosis fungoides,,False,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/8e14a3fe5101161017215ce4bc75be54.jpg
+72df197c4d2328ff1191aaace64ea8e7,porokeratosis actinic,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/72df197c4d2328ff1191aaace64ea8e7.jpg
+9600c2c9fd3ca1db15ff6a3eb115b130,naevus comedonicus,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9600c2c9fd3ca1db15ff6a3eb115b130.jpg
+96c0a686c6d2b974497d4c080d454df5,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/96c0a686c6d2b974497d4c080d454df5.jpg
+6eab97097e17ebb49078b6f45c9f185a,basal cell carcinoma,bcc,True,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6eab97097e17ebb49078b6f45c9f185a.jpg
+d15ea5efb526bdce8bde8b385f76905a,mycosis fungoides,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d15ea5efb526bdce8bde8b385f76905a.jpg
+80af44814ea5730ac2e9ba49971ed054,melanoma,mel,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/80af44814ea5730ac2e9ba49971ed054.jpg
+6ea20aa255135dcdad4c4c539fc02952,fordyce spots,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6ea20aa255135dcdad4c4c539fc02952.jpg
+3354d6e561d84457af0adddab4686b31,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3354d6e561d84457af0adddab4686b31.jpg
+bffd8a9b8bbc1e2fb0cbbd03d1733d64,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/bffd8a9b8bbc1e2fb0cbbd03d1733d64.jpg
+3fac0ed7c8a7bd96981e6b0370beb67a,porokeratosis of mibelli,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3fac0ed7c8a7bd96981e6b0370beb67a.jpg
+2d924a5a87ebe16ae171aa19ae304f5b,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/2d924a5a87ebe16ae171aa19ae304f5b.jpg
+3bc7859eacff502567c5e7d4c3675386,syringoma,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3bc7859eacff502567c5e7d4c3675386.jpg
+051e5c8ce730d6a81961ca551c9fdb2a,melanoma,mel,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/051e5c8ce730d6a81961ca551c9fdb2a.jpg
+68317da6a46ee51da61f8973fb36c13c,granuloma pyogenic,vasc,True,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/68317da6a46ee51da61f8973fb36c13c.jpg
+e5afb8b3f6b6586ebc4264cccc2ac3ed,telangiectases,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e5afb8b3f6b6586ebc4264cccc2ac3ed.jpg
+88606e63a0533fcc7728778f5ac997a1,syringoma,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/88606e63a0533fcc7728778f5ac997a1.jpg
+142010938ae529cd6d394a803c7d135d,squamous cell carcinoma,,False,1,6,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/142010938ae529cd6d394a803c7d135d.jpg
+414d1baaee908089a3c09143507d5fd8,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/414d1baaee908089a3c09143507d5fd8.jpg
+14123577f30e3a495ac84e2cf1244a99,kaposi sarcoma,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/14123577f30e3a495ac84e2cf1244a99.jpg
+613bb35e2fb482c4bb7a4925ec0743b3,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/613bb35e2fb482c4bb7a4925ec0743b3.jpg
+2f330a206b1b7c37b1d82dfd04e25e04,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/2f330a206b1b7c37b1d82dfd04e25e04.jpg
+718c0e95d068f9ba941323dff275a93a,porokeratosis of mibelli,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/718c0e95d068f9ba941323dff275a93a.jpg
+6d5dacc378b1328e0acf3070cb2b03b7,fordyce spots,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6d5dacc378b1328e0acf3070cb2b03b7.jpg
+8ad1a12672261156e2dd3ac462215d76,melanoma,mel,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/8ad1a12672261156e2dd3ac462215d76.jpg
+a8e48833aa24c2cdddb82cf83f1e3786,prurigo nodularis,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a8e48833aa24c2cdddb82cf83f1e3786.jpg
+6f7e7323fc3b1d98c4e3bfe5273f6b92,melanoma,mel,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6f7e7323fc3b1d98c4e3bfe5273f6b92.jpg
+1d1ee437001fa401e4a5916c93f7e2ae,kaposi sarcoma,,False,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/1d1ee437001fa401e4a5916c93f7e2ae.jpg
+f6ccdc5b72ec1c8360ca3625c6caae82,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/f6ccdc5b72ec1c8360ca3625c6caae82.jpg
+a8558bbb85a4e1854e2e0d581de9e886,mycosis fungoides,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a8558bbb85a4e1854e2e0d581de9e886.jpg
+f090c4485572120e94c74abbdaa465dd,granuloma pyogenic,vasc,True,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/f090c4485572120e94c74abbdaa465dd.jpg
+8a891f4bfb77344d6ae4d236cb9ac4e5,melanoma,mel,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/8a891f4bfb77344d6ae4d236cb9ac4e5.jpg
+2aa5dac8b5f87535800796c039a818c8,actinic keratosis,akiec,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/2aa5dac8b5f87535800796c039a818c8.jpg
+22bcca7d579abf5c2c121c98aa01a4c7,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/22bcca7d579abf5c2c121c98aa01a4c7.jpg
+e96aa1f63f0fefc720b3c880ed99df3a,telangiectases,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e96aa1f63f0fefc720b3c880ed99df3a.jpg
+9069774637223d3e3c1b7663e35e9207,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9069774637223d3e3c1b7663e35e9207.jpg
+06aa37c1fb2ae9dadf126143b98a1640,melanoma,mel,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/06aa37c1fb2ae9dadf126143b98a1640.jpg
+07c3f44536b46156450cf81a451ccedb,mycosis fungoides,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/07c3f44536b46156450cf81a451ccedb.jpg
+6fb6afb84ad3fadb641d9d5673156e93,squamous cell carcinoma,,False,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6fb6afb84ad3fadb641d9d5673156e93.jpg
+cd6ce97763ba3f98385e83b05aa7458c,dermatofibroma,df,True,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/cd6ce97763ba3f98385e83b05aa7458c.jpg
+c40432238e3ce04f39d1d23f13527c67,squamous cell carcinoma,,False,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c40432238e3ce04f39d1d23f13527c67.jpg
+d79c66a92d55620af459bc25e190971a,prurigo nodularis,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d79c66a92d55620af459bc25e190971a.jpg
+59f836f94168551a1a24e73352d68ae3,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/59f836f94168551a1a24e73352d68ae3.jpg
+bb3d08781eb23890a9909201deed8c85,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/bb3d08781eb23890a9909201deed8c85.jpg
+a9a8e1bda61bd6d24d074b571fec6853,fordyce spots,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a9a8e1bda61bd6d24d074b571fec6853.jpg
+15a259f7d6ba10129c0cc837d551a5b8,squamous cell carcinoma,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/15a259f7d6ba10129c0cc837d551a5b8.jpg
+70a229de10ed48af1fd97db19997aa62,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/70a229de10ed48af1fd97db19997aa62.jpg
+4c6e412b4f3f5b743e7fbc2a2c535eef,squamous cell carcinoma,,False,1,6,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/4c6e412b4f3f5b743e7fbc2a2c535eef.jpg
+4ff1ea06e98ef27ae93b27fbfa384a75,melanoma,mel,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/4ff1ea06e98ef27ae93b27fbfa384a75.jpg
+7270099b2bb8e4b2454a5e23c5c8960b,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/7270099b2bb8e4b2454a5e23c5c8960b.jpg
+91c2a2d75d43488ff67d36bafefaeba7,prurigo nodularis,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/91c2a2d75d43488ff67d36bafefaeba7.jpg
+f7c6e5f7929dd5ca2b066698fd2e83ba,melanoma,mel,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/f7c6e5f7929dd5ca2b066698fd2e83ba.jpg
+cee7765b5c79a3c4a5354fe3a755c388,mycosis fungoides,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/cee7765b5c79a3c4a5354fe3a755c388.jpg
+f6e60656f07352aa4b604fd121c7b8a6,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/f6e60656f07352aa4b604fd121c7b8a6.jpg
+fcc9ed3892215e076e9dc5b7a8bf81e7,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/fcc9ed3892215e076e9dc5b7a8bf81e7.jpg
+ee66b882c6b13c71daaaa7141969b0cc,syringoma,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ee66b882c6b13c71daaaa7141969b0cc.jpg
+b1f5e53bd14607b73779265e8ba0acd4,mycosis fungoides,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/b1f5e53bd14607b73779265e8ba0acd4.jpg
+58e381db621adcc7dfb8d6755a61bccd,lymphangioma,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/58e381db621adcc7dfb8d6755a61bccd.jpg
+5ff2e2cbcbb9f92610ec54dca324d149,basal cell carcinoma,bcc,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5ff2e2cbcbb9f92610ec54dca324d149.jpg
+73ac23918c9537a8c792938b64f779e0,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/73ac23918c9537a8c792938b64f779e0.jpg
+d8f292e57a074853bfbdb305a9eb73f6,syringoma,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d8f292e57a074853bfbdb305a9eb73f6.jpg
+c9d828d3c3cc193f7c802814fb6fba11,telangiectases,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c9d828d3c3cc193f7c802814fb6fba11.jpg
+cd5e1db7f0aac364ba2a0fd6407dd4cf,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/cd5e1db7f0aac364ba2a0fd6407dd4cf.jpg
+85eecdee71e8ac56831eb6bf276c28bb,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/85eecdee71e8ac56831eb6bf276c28bb.jpg
+d9480e888a1caa8f33fb117b24424eeb,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d9480e888a1caa8f33fb117b24424eeb.jpg
+95c2deba9f2b97f6f482f0be1c69c0c0,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/95c2deba9f2b97f6f482f0be1c69c0c0.jpg
+9dd0c1d46a417fa57f686091e213920e,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9dd0c1d46a417fa57f686091e213920e.jpg
+875d767d2fa63aa3f740d7d19f21e32a,basal cell carcinoma,bcc,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/875d767d2fa63aa3f740d7d19f21e32a.jpg
+84bb739a297c4d52efe756a2f398f1da,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/84bb739a297c4d52efe756a2f398f1da.jpg
+2a5ade59d80877fcfc12811abe61556e,mycosis fungoides,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/2a5ade59d80877fcfc12811abe61556e.jpg
+bf50a7b1441576de64d5a5cd44c75c48,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/bf50a7b1441576de64d5a5cd44c75c48.jpg
+37566d4150bbc6080c2dd4ecc7ff9431,mycosis fungoides,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/37566d4150bbc6080c2dd4ecc7ff9431.jpg
+20befb1b6128fad2e770487c5b998d6c,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/20befb1b6128fad2e770487c5b998d6c.jpg
+ace824524daf49082f44882d8659a50b,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ace824524daf49082f44882d8659a50b.jpg
+7c015dcdbe6e3f3c2911a64342c135c6,melanoma,mel,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/7c015dcdbe6e3f3c2911a64342c135c6.jpg
+0a152642bc8270880808ab9477846866,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/0a152642bc8270880808ab9477846866.jpg
+3fbb46ab616ef3d1725db205095b2d03,naevus comedonicus,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3fbb46ab616ef3d1725db205095b2d03.jpg
+87089a4409606968748d64f20865a2dc,kaposi sarcoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/87089a4409606968748d64f20865a2dc.jpg
+b0acf3a63fa757598b06c51a431eea6d,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/b0acf3a63fa757598b06c51a431eea6d.jpg
+13aa2de8804ae601cd45c1c4cac9bc6f,melanoma,mel,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/13aa2de8804ae601cd45c1c4cac9bc6f.jpg
+11ac867b9e3bd555d22a4945ceaffcf6,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/11ac867b9e3bd555d22a4945ceaffcf6.jpg
+c5d35b4740eb83ed02bfa93966de2276,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c5d35b4740eb83ed02bfa93966de2276.jpg
+8f00177862cb143ca7effe4d6f57a104,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/8f00177862cb143ca7effe4d6f57a104.jpg
+6f1cea03b7d8e82e852c1f95ee8a9d0f,mycosis fungoides,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6f1cea03b7d8e82e852c1f95ee8a9d0f.jpg
+d481e82db27a8a1cdef7083d7d52a5f8,syringoma,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d481e82db27a8a1cdef7083d7d52a5f8.jpg
+1e9df108fbd1e38ca2bfc792e00520e3,mucous cyst,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/1e9df108fbd1e38ca2bfc792e00520e3.jpg
+d4c50e54ff437793a0e27cc60416dfbf,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d4c50e54ff437793a0e27cc60416dfbf.jpg
+62462e18a0638d8e480dd2f80ea05f9a,granuloma pyogenic,vasc,True,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/62462e18a0638d8e480dd2f80ea05f9a.jpg
+f938b1757e030e713c81ab5ccf86dc93,lymphangioma,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/f938b1757e030e713c81ab5ccf86dc93.jpg
+de2a6626fa354f736fae29f7402956f1,squamous cell carcinoma,,False,1,6,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/de2a6626fa354f736fae29f7402956f1.jpg
+0b4d3115ffeae11ac35e71766a28c748,mycosis fungoides,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/0b4d3115ffeae11ac35e71766a28c748.jpg
+5b80aba14b5caf42e854d17d3cdf2df2,basal cell carcinoma,bcc,True,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5b80aba14b5caf42e854d17d3cdf2df2.jpg
+9b470afe41438bbf127bcff35591a461,basal cell carcinoma,bcc,True,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9b470afe41438bbf127bcff35591a461.jpg
+4a79b6c4159711edb7f3d868986159ec,naevus comedonicus,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/4a79b6c4159711edb7f3d868986159ec.jpg
+4232bfc4519a01247ebebb87f74fbde1,mycosis fungoides,,False,1,6,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/4232bfc4519a01247ebebb87f74fbde1.jpg
+e03a74d6e3859a7f29e7f77190c50d8f,squamous cell carcinoma,,False,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e03a74d6e3859a7f29e7f77190c50d8f.jpg
+339d21e178104dd6280e1ac6d354a695,melanoma,mel,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/339d21e178104dd6280e1ac6d354a695.jpg
+d355c68d7a408adefaac774c6ff660d9,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d355c68d7a408adefaac774c6ff660d9.jpg
+3b7e06dda645a02dca6abfc20a02c4b5,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3b7e06dda645a02dca6abfc20a02c4b5.jpg
+8bdf085e79f86fbfd2f5141b5b3df776,kaposi sarcoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/8bdf085e79f86fbfd2f5141b5b3df776.jpg
+c01623aebd4b43f4a36b39c4fe3eb847,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c01623aebd4b43f4a36b39c4fe3eb847.jpg
+967a8b6daeb91f97027f409fe778b714,squamous cell carcinoma,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/967a8b6daeb91f97027f409fe778b714.jpg
+d95c392d3e9ee2f7adbd7ddbda21d686,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d95c392d3e9ee2f7adbd7ddbda21d686.jpg
+0bc9e550f5428ba100d3cd202eb3a033,syringoma,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/0bc9e550f5428ba100d3cd202eb3a033.jpg
+2869dab9acf2f66a2f6a84564744e2b0,mycosis fungoides,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/2869dab9acf2f66a2f6a84564744e2b0.jpg
+4ab4fa98f5acf7ec42886917128df401,melanoma,mel,True,1,6,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/4ab4fa98f5acf7ec42886917128df401.jpg
+9beeeb0b8f6d8468c3e88cc31006deae,mycosis fungoides,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9beeeb0b8f6d8468c3e88cc31006deae.jpg
+6a67334786785135b8acaeac2deaf861,prurigo nodularis,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6a67334786785135b8acaeac2deaf861.jpg
+ba463307826118df842dde3d86035e64,syringoma,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ba463307826118df842dde3d86035e64.jpg
+9209a4be6a83500ae0c536cc16386284,basal cell carcinoma,bcc,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9209a4be6a83500ae0c536cc16386284.jpg
+8b1aac66f2434dc37c84ba01f2c08605,melanoma,mel,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/8b1aac66f2434dc37c84ba01f2c08605.jpg
+c02bd8d61feda28f1cf90efb126b5b1a,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c02bd8d61feda28f1cf90efb126b5b1a.jpg
+0fd4f7d195dd7b1355d2389d8b2ed1dc,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/0fd4f7d195dd7b1355d2389d8b2ed1dc.jpg
+e923714f9e9f1efa1b8ba453445e699c,actinic keratosis,akiec,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e923714f9e9f1efa1b8ba453445e699c.jpg
+6907a4d2fbc55ee63fc6ea21dd3cd101,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6907a4d2fbc55ee63fc6ea21dd3cd101.jpg
+c9d6da6e630c177dc49d9599621a7483,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c9d6da6e630c177dc49d9599621a7483.jpg
+ec434ee7ba467dd5ec5a4b87fd515e29,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ec434ee7ba467dd5ec5a4b87fd515e29.jpg
+afa20ef60268a59dc941d8de20af6abd,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/afa20ef60268a59dc941d8de20af6abd.jpg
+516f653ad62aac360ff790f52ae5437c,granuloma pyogenic,vasc,True,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/516f653ad62aac360ff790f52ae5437c.jpg
+8c00a4d7a5bb338d4538945e2e4c8cd6,naevus comedonicus,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/8c00a4d7a5bb338d4538945e2e4c8cd6.jpg
+3a1577a82589d62ee3eb845e9c318ca8,pilar cyst,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3a1577a82589d62ee3eb845e9c318ca8.jpg
+b30468853e0ad984dfbf53fceee5942f,melanoma,mel,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/b30468853e0ad984dfbf53fceee5942f.jpg
+a0429ec7dd6733573064f6056eb7944e,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a0429ec7dd6733573064f6056eb7944e.jpg
+f2404024ad9adf7355a5363efe418567,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/f2404024ad9adf7355a5363efe418567.jpg
+7d5ad8c28f8ef3587fb14ddb53c316cd,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/7d5ad8c28f8ef3587fb14ddb53c316cd.jpg
+19ce53c364f3b0b022270c91e8ea64d7,syringoma,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/19ce53c364f3b0b022270c91e8ea64d7.jpg
+228c237da9bca35c55632db3a7b78264,squamous cell carcinoma,,False,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/228c237da9bca35c55632db3a7b78264.jpg
+99e361c5820619ab35c68cac47b41ea5,porokeratosis of mibelli,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/99e361c5820619ab35c68cac47b41ea5.jpg
+6291ff38493700eccb9816dc3586cd17,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6291ff38493700eccb9816dc3586cd17.jpg
+b76381e00a47d51418c19231ec321e20,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/b76381e00a47d51418c19231ec321e20.jpg
+22bd8aa5373f1091456b7f40af1ce786,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/22bd8aa5373f1091456b7f40af1ce786.jpg
+6b174a5db8261270d5620a19f78898c8,basal cell carcinoma,bcc,True,1,6,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6b174a5db8261270d5620a19f78898c8.jpg
+16da44ca4bd3c77321401f8f4ae82138,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/16da44ca4bd3c77321401f8f4ae82138.jpg
+31ef1691003e2135a9e796254d596d64,basal cell carcinoma,bcc,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/31ef1691003e2135a9e796254d596d64.jpg
+eefcaa4061e195fa602680a763c5e79a,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/eefcaa4061e195fa602680a763c5e79a.jpg
+32402e8c62ef1a1d67723e10a356335b,basal cell carcinoma,bcc,True,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/32402e8c62ef1a1d67723e10a356335b.jpg
+f37e2d17279aeb64cc2674d72291b4ae,mycosis fungoides,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/f37e2d17279aeb64cc2674d72291b4ae.jpg
+1e47962dfdfe1ccaaf34732868a16145,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/1e47962dfdfe1ccaaf34732868a16145.jpg
+d6fc0056182f22e51d727af0524ad8df,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d6fc0056182f22e51d727af0524ad8df.jpg
+9596c8487ccf09bf836a1e308b440f7b,naevus comedonicus,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9596c8487ccf09bf836a1e308b440f7b.jpg
+ab7f5d4d82844334fd046cfa3d0c52b7,squamous cell carcinoma,,False,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ab7f5d4d82844334fd046cfa3d0c52b7.jpg
+3b290d262098f761d719aa07cf36c040,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3b290d262098f761d719aa07cf36c040.jpg
+514d66c5bfd013ff057365fcd5c995f2,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/514d66c5bfd013ff057365fcd5c995f2.jpg
+5d25c6673ea2d8b1268f9b644723843d,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5d25c6673ea2d8b1268f9b644723843d.jpg
+ae0f57af6ace4b075703d55ff00f2574,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ae0f57af6ace4b075703d55ff00f2574.jpg
+99c09906cd9631d6ff648f680ce3c7a2,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/99c09906cd9631d6ff648f680ce3c7a2.jpg
+c118e1b0b179f299b4a814d78059c137,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c118e1b0b179f299b4a814d78059c137.jpg
+4343f98b39a54c43563b2819a20beaea,kaposi sarcoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/4343f98b39a54c43563b2819a20beaea.jpg
+37804e80bc8a269bd456fa8f67b3a839,milia,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/37804e80bc8a269bd456fa8f67b3a839.jpg
+ffe62c609421e3adaa69ee1751dd6a37,porokeratosis of mibelli,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ffe62c609421e3adaa69ee1751dd6a37.jpg
+df230db5bd345ad708464fb9ecce6a55,fordyce spots,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/df230db5bd345ad708464fb9ecce6a55.jpg
+8befc3a0c8600e273977e3a8888a802f,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/8befc3a0c8600e273977e3a8888a802f.jpg
+04672ea146d9dbc081cf63c160c7dfa0,basal cell carcinoma,bcc,True,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/04672ea146d9dbc081cf63c160c7dfa0.jpg
+3889e119deceb3e9f6b0719ad9431086,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3889e119deceb3e9f6b0719ad9431086.jpg
+eec8c53d191fee6417cfcd4f12d415d3,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/eec8c53d191fee6417cfcd4f12d415d3.jpg
+c3b96b61412f2004d8c5a281ce9ffcd3,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c3b96b61412f2004d8c5a281ce9ffcd3.jpg
+2dfbfb0d7468ff9aa4d7c70bcf4a84c7,porokeratosis actinic,,False,0,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/2dfbfb0d7468ff9aa4d7c70bcf4a84c7.jpg
+d33000ba378f61a583220a7fc0eade81,actinic keratosis,akiec,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d33000ba378f61a583220a7fc0eade81.jpg
+63f2efe8aab42d66f08a223d21b79f9d,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/63f2efe8aab42d66f08a223d21b79f9d.jpg
+ddbe1c3f36e36d3e2c884742ce576279,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ddbe1c3f36e36d3e2c884742ce576279.jpg
+9af2edfb123f4ff28cfbec38a2ed3e88,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9af2edfb123f4ff28cfbec38a2ed3e88.jpg
+ce6185287c4b9aabd353be048b379f22,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ce6185287c4b9aabd353be048b379f22.jpg
+aed381c868ecd4d8bcd3d78390206a60,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/aed381c868ecd4d8bcd3d78390206a60.jpg
+5d67b5d6f9ae8f186a2c76573d5000b0,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5d67b5d6f9ae8f186a2c76573d5000b0.jpg
+257b98dac6241fa7fc474d3ccd0cc23e,squamous cell carcinoma,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/257b98dac6241fa7fc474d3ccd0cc23e.jpg
+82375585ff47e3738a54447e43b613f2,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/82375585ff47e3738a54447e43b613f2.jpg
+524aaebd1cc57cbc543f8f1c499615d4,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/524aaebd1cc57cbc543f8f1c499615d4.jpg
+17313d3de1e4c2952908201cb825e340,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/17313d3de1e4c2952908201cb825e340.jpg
+0de026e61445d16bc819b7f05ad2a68d,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/0de026e61445d16bc819b7f05ad2a68d.jpg
+5a55b6a5368fee12881efc2bfb3ddb29,prurigo nodularis,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5a55b6a5368fee12881efc2bfb3ddb29.jpg
+c0a31afecc839c5fccf8c15ca9cee431,melanoma,mel,True,1,6,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c0a31afecc839c5fccf8c15ca9cee431.jpg
+0a55e2e0b4d0241785ba9787829c6dfc,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/0a55e2e0b4d0241785ba9787829c6dfc.jpg
+19052eee2e7efa39b3089fff1c5f8f77,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/19052eee2e7efa39b3089fff1c5f8f77.jpg
+47cb1bb512da0f22002f75e9f158c6e8,actinic keratosis,akiec,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/47cb1bb512da0f22002f75e9f158c6e8.jpg
+190822f2e75490299428db99d2f34486,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/190822f2e75490299428db99d2f34486.jpg
+ba91d5fb3912773dbcc64434d8f129a7,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ba91d5fb3912773dbcc64434d8f129a7.jpg
+78219f1a6402b8f83a9eecfed6a35c0c,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/78219f1a6402b8f83a9eecfed6a35c0c.jpg
+1663e75536f056d5158dcd192e591b1e,prurigo nodularis,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/1663e75536f056d5158dcd192e591b1e.jpg
+cd509e89fbf306cbd9e46574e6bc4391,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/cd509e89fbf306cbd9e46574e6bc4391.jpg
+72015b5cbc3acebc1441248befaa321a,mycosis fungoides,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/72015b5cbc3acebc1441248befaa321a.jpg
+9bfb3777fbfe372a890ce8ad2fe29d31,mycosis fungoides,,False,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9bfb3777fbfe372a890ce8ad2fe29d31.jpg
+62730dff94663cd3ecfd226478e7bc72,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/62730dff94663cd3ecfd226478e7bc72.jpg
+ac6e3dc1e49d8d74f51345ba2876ec18,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ac6e3dc1e49d8d74f51345ba2876ec18.jpg
+e96f62903251bfa28d6d4ecf6c4341f4,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e96f62903251bfa28d6d4ecf6c4341f4.jpg
+ce7b0d125669568a40712915b5d47459,mycosis fungoides,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ce7b0d125669568a40712915b5d47459.jpg
+5802610b87c8098cf71de102f2e9652d,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5802610b87c8098cf71de102f2e9652d.jpg
+5690933c136cfc1eb629062b05be1b83,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5690933c136cfc1eb629062b05be1b83.jpg
+df8704cc8d07e12536c22cb9670dbb25,kaposi sarcoma,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/df8704cc8d07e12536c22cb9670dbb25.jpg
+e54daa4b483474920f81739c264c1efc,basal cell carcinoma,bcc,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e54daa4b483474920f81739c264c1efc.jpg
+548ec840d0d93a2e469cd33f6127cd6d,prurigo nodularis,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/548ec840d0d93a2e469cd33f6127cd6d.jpg
+429baf43d2dfce514c2bbf837a537623,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/429baf43d2dfce514c2bbf837a537623.jpg
+530b010e31741289b4cb1b1f07bb2380,pilar cyst,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/530b010e31741289b4cb1b1f07bb2380.jpg
+f9c6ce09c18ab2ba730a0ed8e92b620f,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/f9c6ce09c18ab2ba730a0ed8e92b620f.jpg
+e78853dfe442ba997bc7a8271082e1a3,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e78853dfe442ba997bc7a8271082e1a3.jpg
+2600344136b9750ac5f65e39bfeaea3f,fordyce spots,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/2600344136b9750ac5f65e39bfeaea3f.jpg
+2d344b03816a60495078387cc99f335d,prurigo nodularis,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/2d344b03816a60495078387cc99f335d.jpg
+cb33bd170307c07e3547c91b825e65a7,pilar cyst,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/cb33bd170307c07e3547c91b825e65a7.jpg
+1dcc2fb45c366dafbb1f45c0e8afd3bd,basal cell carcinoma,bcc,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/1dcc2fb45c366dafbb1f45c0e8afd3bd.jpg
+ff65d3db00e773387f09da586f59f545,prurigo nodularis,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ff65d3db00e773387f09da586f59f545.jpg
+3051fedba7a0300d60d48d91766831c4,kaposi sarcoma,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3051fedba7a0300d60d48d91766831c4.jpg
+3a99a5259471f5fee1d4db0d2067b413,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3a99a5259471f5fee1d4db0d2067b413.jpg
+10cbe527905d61220233b3b00e5566ee,syringoma,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/10cbe527905d61220233b3b00e5566ee.jpg
+a468181a518bae4b2f40c237969c97df,mycosis fungoides,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a468181a518bae4b2f40c237969c97df.jpg
+752f4f78bf2794442a03155ca7647a87,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/752f4f78bf2794442a03155ca7647a87.jpg
+a6887106885c0371916de914af87c31d,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a6887106885c0371916de914af87c31d.jpg
+d96a857ee0300968debe100bdf7d6e24,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d96a857ee0300968debe100bdf7d6e24.jpg
+532504148c464e82a7bd970a0e2ac371,pilar cyst,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/532504148c464e82a7bd970a0e2ac371.jpg
+3b7dbe80a5fa8ca9af3620b1d79acec6,mycosis fungoides,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3b7dbe80a5fa8ca9af3620b1d79acec6.jpg
+9c086096fe77da43c2ed2be854b657a2,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9c086096fe77da43c2ed2be854b657a2.jpg
+f420eb73f0b50a89b5fddccc85796062,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/f420eb73f0b50a89b5fddccc85796062.jpg
+fefef7382f3fdab7506fac1238c8b81c,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/fefef7382f3fdab7506fac1238c8b81c.jpg
+9d0ac0581b79c21928705c61bc05a636,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9d0ac0581b79c21928705c61bc05a636.jpg
+4fa9a2f6266c5e685bbce85809b99bee,squamous cell carcinoma,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/4fa9a2f6266c5e685bbce85809b99bee.jpg
+c996308d0e96ee68ce1353c7a4810a31,porokeratosis actinic,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c996308d0e96ee68ce1353c7a4810a31.jpg
+7ee21e6c71ee77980f3480bdbbf27a88,prurigo nodularis,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/7ee21e6c71ee77980f3480bdbbf27a88.jpg
+910c7ae0e80a50e2774cf4b166378b18,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/910c7ae0e80a50e2774cf4b166378b18.jpg
+084d223d5918ec2ddae37f2f8061e23c,melanoma,mel,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/084d223d5918ec2ddae37f2f8061e23c.jpg
+8be70cfaaeadbb20bfc0cc4f874bd1d4,porokeratosis actinic,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/8be70cfaaeadbb20bfc0cc4f874bd1d4.jpg
+b836e1e86e845deaf8b280c0246d86a4,porokeratosis of mibelli,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/b836e1e86e845deaf8b280c0246d86a4.jpg
+0e16117b2b9d1e457987386e363cc03c,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/0e16117b2b9d1e457987386e363cc03c.jpg
+b2a36a8d0b2c0d129e7510a32c18bdcc,mycosis fungoides,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/b2a36a8d0b2c0d129e7510a32c18bdcc.jpg
+f44f3454329e674663e68da31c24e674,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/f44f3454329e674663e68da31c24e674.jpg
+44df5dceb5722eeaac76f8957926ae0a,prurigo nodularis,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/44df5dceb5722eeaac76f8957926ae0a.jpg
+3368f86f3ab52a1362f4c1aac02c14be,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3368f86f3ab52a1362f4c1aac02c14be.jpg
+506c69da28b63b617677deafd750c3de,prurigo nodularis,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/506c69da28b63b617677deafd750c3de.jpg
+057144673db592e4c06d3eae41574c10,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/057144673db592e4c06d3eae41574c10.jpg
+e2b108ec0b0d9df5ad536cfde4fb543f,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e2b108ec0b0d9df5ad536cfde4fb543f.jpg
+45297051705ac6a8b8d04264cae21bc3,squamous cell carcinoma,,False,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/45297051705ac6a8b8d04264cae21bc3.jpg
+6bc3cb3a8500f1fb22684028b720a032,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6bc3cb3a8500f1fb22684028b720a032.jpg
+e315766377e07b3a78c789f1ef6cf529,melanoma,mel,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e315766377e07b3a78c789f1ef6cf529.jpg
+dfe4994c0601b1cd8f94e076f6945c3f,kaposi sarcoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/dfe4994c0601b1cd8f94e076f6945c3f.jpg
+04437cd3092a8922dc9af8100d350431,kaposi sarcoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/04437cd3092a8922dc9af8100d350431.jpg
+40b3e8829b08cfac1b06b44857e290f4,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/40b3e8829b08cfac1b06b44857e290f4.jpg
+89fec580f8f8f7bab2f4199ff2234e7f,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/89fec580f8f8f7bab2f4199ff2234e7f.jpg
+ab641dc2d33a9a81e7d931eb47e3be4e,mycosis fungoides,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ab641dc2d33a9a81e7d931eb47e3be4e.jpg
+df85f658d1cf5b29c95d2018c32a050a,mucous cyst,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/df85f658d1cf5b29c95d2018c32a050a.jpg
+c69c1b503d56830699dc0fbbb5c9c1f0,prurigo nodularis,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c69c1b503d56830699dc0fbbb5c9c1f0.jpg
+923534fd044e776e66d0e5fca35e0a1c,mycosis fungoides,,False,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/923534fd044e776e66d0e5fca35e0a1c.jpg
+06f65d8dde6dde8c772966689a06ad66,syringoma,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/06f65d8dde6dde8c772966689a06ad66.jpg
+ddc8eaaf09188277072ee805cb73c8da,prurigo nodularis,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ddc8eaaf09188277072ee805cb73c8da.jpg
+74a2d7b3c01c63f68614c48270507f89,prurigo nodularis,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/74a2d7b3c01c63f68614c48270507f89.jpg
+afc4bdb0cdefbdb03a1335a89ebe49c6,kaposi sarcoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/afc4bdb0cdefbdb03a1335a89ebe49c6.jpg
+07de122cbdd10a1b4719b6c9c8cb764f,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/07de122cbdd10a1b4719b6c9c8cb764f.jpg
+93f92f695c7e5d55004f1f05d8617f12,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/93f92f695c7e5d55004f1f05d8617f12.jpg
+34eb78207519afd3d4835e52a67218d5,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/34eb78207519afd3d4835e52a67218d5.jpg
+5c58b1691f53c9ab0c4a8a5f7e49c8ff,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5c58b1691f53c9ab0c4a8a5f7e49c8ff.jpg
+9b950015c022988a79291ec308d2c839,porokeratosis actinic,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9b950015c022988a79291ec308d2c839.jpg
+9f02224f0aecb68e7e32278e3fc316b3,porokeratosis of mibelli,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9f02224f0aecb68e7e32278e3fc316b3.jpg
+31101499ce05d4685f06fe3267e50c20,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/31101499ce05d4685f06fe3267e50c20.jpg
+24541df12ac58db17a35401ee7e427f9,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/24541df12ac58db17a35401ee7e427f9.jpg
+d11416a368eb814bae7eeb54d357f46b,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d11416a368eb814bae7eeb54d357f46b.jpg
+d5ecee92dd62521055328614523535ac,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d5ecee92dd62521055328614523535ac.jpg
+08a183312614facc181ff92c032dc8b0,squamous cell carcinoma,,False,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/08a183312614facc181ff92c032dc8b0.jpg
+2dc5c700e1ba2c10091d84c7c8818a7a,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/2dc5c700e1ba2c10091d84c7c8818a7a.jpg
+93c3ccc320820c1ea641dc6244f03109,basal cell carcinoma,bcc,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/93c3ccc320820c1ea641dc6244f03109.jpg
+84e466bb6cfd0812bf7c0ccb26132202,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/84e466bb6cfd0812bf7c0ccb26132202.jpg
+70766ed2b71ab0e8c5b387e172213eee,melanoma,mel,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/70766ed2b71ab0e8c5b387e172213eee.jpg
+e268515e2171df91156578c7d0862969,telangiectases,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e268515e2171df91156578c7d0862969.jpg
+ac713d803bfccd03939a4d3a0785491c,prurigo nodularis,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ac713d803bfccd03939a4d3a0785491c.jpg
+70febe1909055262ca282551a222a10f,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/70febe1909055262ca282551a222a10f.jpg
+61c220d156f4c0cf2acdf5c8a9cc8ab1,dermatofibroma,df,True,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/61c220d156f4c0cf2acdf5c8a9cc8ab1.jpg
+bebe28df15b1511d462e21666d9ed9c1,prurigo nodularis,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/bebe28df15b1511d462e21666d9ed9c1.jpg
+25240cda5c5a576b9bbf092957512804,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/25240cda5c5a576b9bbf092957512804.jpg
+2b703d98eb26cef83288706714897fee,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/2b703d98eb26cef83288706714897fee.jpg
+8b545da3675c0f8fa30fff4b2c75c4f6,squamous cell carcinoma,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/8b545da3675c0f8fa30fff4b2c75c4f6.jpg
+c22dfb448848253cc53435cdb23c1271,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c22dfb448848253cc53435cdb23c1271.jpg
+96004967206f290b58a07554103b46df,mycosis fungoides,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/96004967206f290b58a07554103b46df.jpg
+7954c76a4c9f3404769986b22e88cc46,kaposi sarcoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/7954c76a4c9f3404769986b22e88cc46.jpg
+7297014b0c70456e5bae9b3d0c846bfe,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/7297014b0c70456e5bae9b3d0c846bfe.jpg
+3a2548935342032a9aff94b776e31c1d,basal cell carcinoma,bcc,True,1,6,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3a2548935342032a9aff94b776e31c1d.jpg
+10a1628a6d86c2e0bf8835bfd60850a1,porokeratosis actinic,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/10a1628a6d86c2e0bf8835bfd60850a1.jpg
+5a84d9c3518bad3403c31fde904acc74,dermatofibroma,df,True,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5a84d9c3518bad3403c31fde904acc74.jpg
+8c3d26edb18555bbc6146f3581a66d82,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/8c3d26edb18555bbc6146f3581a66d82.jpg
+d799c42032899b30e39a5ce95c27f098,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d799c42032899b30e39a5ce95c27f098.jpg
+0b283a47352d88ab55257c9fce2d3603,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/0b283a47352d88ab55257c9fce2d3603.jpg
+6b337bc10e258453c38f7d284ac4bbef,granuloma pyogenic,vasc,True,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6b337bc10e258453c38f7d284ac4bbef.jpg
+15ae20e3d92a7416e655443dc94b652d,actinic keratosis,akiec,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/15ae20e3d92a7416e655443dc94b652d.jpg
+44db8ec026393a9fe950d286824bea30,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/44db8ec026393a9fe950d286824bea30.jpg
+37f690a927de69201eb6bc760b59985f,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/37f690a927de69201eb6bc760b59985f.jpg
+6a656accd59e8b48a7a170d8249a527b,squamous cell carcinoma,,False,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6a656accd59e8b48a7a170d8249a527b.jpg
+0751a673ac74656b792bc19927d5e851,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/0751a673ac74656b792bc19927d5e851.jpg
+cf561d08ac46d0fda678bff6621005ee,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/cf561d08ac46d0fda678bff6621005ee.jpg
+5f6bf606eaef0ac72ec1132558e8160a,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5f6bf606eaef0ac72ec1132558e8160a.jpg
+c23326630cac06140bf03363cb334c71,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c23326630cac06140bf03363cb334c71.jpg
+8a3f07df6cf5f88cf06a9a2b0aa35422,congenital nevus,nv,True,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/8a3f07df6cf5f88cf06a9a2b0aa35422.jpg
+0fe16f60d42c04ba809fd70085a11b50,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/0fe16f60d42c04ba809fd70085a11b50.jpg
+64ad852dc5e267ec279e02f7ec0b7307,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/64ad852dc5e267ec279e02f7ec0b7307.jpg
+3c248f623e262cadd1a608642df1934b,actinic keratosis,akiec,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3c248f623e262cadd1a608642df1934b.jpg
+a6652385250358e2cc805181be1123f9,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a6652385250358e2cc805181be1123f9.jpg
+e598f0548d155a35596d25296ceb18aa,pilar cyst,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e598f0548d155a35596d25296ceb18aa.jpg
+70b283d0053a683abc14e4cf4ce83ac5,squamous cell carcinoma,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/70b283d0053a683abc14e4cf4ce83ac5.jpg
+208ee7e29b58510ccc66af2e7db1f360,porokeratosis actinic,,False,0,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/208ee7e29b58510ccc66af2e7db1f360.jpg
+fb7c18fe1b5696c01c4e7f1874bc80b6,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/fb7c18fe1b5696c01c4e7f1874bc80b6.jpg
+6c696fbd08a9e2d5cf7d8f47f721738d,dermatofibroma,df,True,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6c696fbd08a9e2d5cf7d8f47f721738d.jpg
+68cd6c2474a38716c149a5e76d383703,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/68cd6c2474a38716c149a5e76d383703.jpg
+f99dfa390fa1ead15791b8719065d193,porokeratosis actinic,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/f99dfa390fa1ead15791b8719065d193.jpg
+20a7ccaaca1040c6cb27604b79c1de79,porokeratosis actinic,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/20a7ccaaca1040c6cb27604b79c1de79.jpg
+db871411820979160cb098e6453399ce,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/db871411820979160cb098e6453399ce.jpg
+14ff311b9905eca10106dfaba83dff8f,mycosis fungoides,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/14ff311b9905eca10106dfaba83dff8f.jpg
+f5b5fc7b1af76ca2db94a3118cffc572,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/f5b5fc7b1af76ca2db94a3118cffc572.jpg
+5dc56924d6d68e2ee3d0dbc2abbab859,prurigo nodularis,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5dc56924d6d68e2ee3d0dbc2abbab859.jpg
+e853570597d53d361cc70868ada1a07b,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e853570597d53d361cc70868ada1a07b.jpg
+a562d02d7c568fcff808364b4e9adab5,syringoma,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a562d02d7c568fcff808364b4e9adab5.jpg
+016abe4884715af85cd3f309f93b9641,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/016abe4884715af85cd3f309f93b9641.jpg
+064964a7ed462b114d9ab6a7111caef7,mycosis fungoides,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/064964a7ed462b114d9ab6a7111caef7.jpg
+585de3087248fafc0600dbeae5cb2692,actinic keratosis,akiec,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/585de3087248fafc0600dbeae5cb2692.jpg
+4f528bf1928eb2aeb6fea903ef744a55,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/4f528bf1928eb2aeb6fea903ef744a55.jpg
+9255b18c770f58de26221d16839fadb2,basal cell carcinoma,bcc,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9255b18c770f58de26221d16839fadb2.jpg
+af98116844cc81ff8cceaaba707315af,basal cell carcinoma,bcc,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/af98116844cc81ff8cceaaba707315af.jpg
+23ca4d83dffa92d9a222b70d803c499c,kaposi sarcoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/23ca4d83dffa92d9a222b70d803c499c.jpg
+63c66f12f7358540ad83f37f109c2a83,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/63c66f12f7358540ad83f37f109c2a83.jpg
+7c3b644eb566121ed53b40d5ffed199a,prurigo nodularis,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/7c3b644eb566121ed53b40d5ffed199a.jpg
+741cf02d5bb563b83cfbb4238207eb1e,syringoma,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/741cf02d5bb563b83cfbb4238207eb1e.jpg
+2427f4ddad999d44139aa8b91e937885,squamous cell carcinoma,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/2427f4ddad999d44139aa8b91e937885.jpg
+c67d42e5e91434bea27c8063d8cf3964,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c67d42e5e91434bea27c8063d8cf3964.jpg
+50229b1b76f93c7205010aa64925118b,squamous cell carcinoma,,False,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/50229b1b76f93c7205010aa64925118b.jpg
+40a8a67e6d6ade17c43beb1d20dbef84,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/40a8a67e6d6ade17c43beb1d20dbef84.jpg
+76a410bec7b2e3644a4b141d8bb0d2c2,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/76a410bec7b2e3644a4b141d8bb0d2c2.jpg
+3e6b4ab56597dce5f196f82b752c43b2,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3e6b4ab56597dce5f196f82b752c43b2.jpg
+bf85b6432c4506d3e8f63c433ba8bfa0,kaposi sarcoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/bf85b6432c4506d3e8f63c433ba8bfa0.jpg
+70a0b051fb01abcd5cdd01bf8b6aa5da,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/70a0b051fb01abcd5cdd01bf8b6aa5da.jpg
+6be528e219f8ce45c9782e2b05ae3c24,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6be528e219f8ce45c9782e2b05ae3c24.jpg
+0e539304dcb700d132400c34f44d21b7,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/0e539304dcb700d132400c34f44d21b7.jpg
+91d9bacd7c1bd47d5d52079842dbbc43,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/91d9bacd7c1bd47d5d52079842dbbc43.jpg
+8e4316c8cc5208eac7a1405d66cb401e,melanoma,mel,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/8e4316c8cc5208eac7a1405d66cb401e.jpg
+0d240e7e0263db3d01450e39cecdb4cc,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/0d240e7e0263db3d01450e39cecdb4cc.jpg
+39d7ad8e2b3eca2f8356b2df57c59767,mycosis fungoides,,False,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/39d7ad8e2b3eca2f8356b2df57c59767.jpg
+958a499709712a0e08e196dd5d94e212,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/958a499709712a0e08e196dd5d94e212.jpg
+3eac623ea306c5c93bca78712a80d88b,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3eac623ea306c5c93bca78712a80d88b.jpg
+8d4f1262a0534e1d906a21a1bcb8707d,mycosis fungoides,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/8d4f1262a0534e1d906a21a1bcb8707d.jpg
+a607cc074aa116f50c08cfae72c5a147,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a607cc074aa116f50c08cfae72c5a147.jpg
+da5c274e15de5f5d36f0f880d577d3bb,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/da5c274e15de5f5d36f0f880d577d3bb.jpg
+aca7d6f50977c69e54dd0113c886edce,porokeratosis actinic,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/aca7d6f50977c69e54dd0113c886edce.jpg
+009c75339a21bb84a6425be6a95938d6,mycosis fungoides,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/009c75339a21bb84a6425be6a95938d6.jpg
+13e11954a6ece398b2efe0e1da5b1aa5,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/13e11954a6ece398b2efe0e1da5b1aa5.jpg
+a74e91f8dc756c38598e07cd0e53e0f1,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a74e91f8dc756c38598e07cd0e53e0f1.jpg
+0585f181e556e00195b5cd00f19b18ad,granuloma pyogenic,vasc,True,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/0585f181e556e00195b5cd00f19b18ad.jpg
+b62b758e86199928edeb470c25904244,actinic keratosis,akiec,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/b62b758e86199928edeb470c25904244.jpg
+40c567216c3762b0d364abb3f718e9b9,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/40c567216c3762b0d364abb3f718e9b9.jpg
+dd02b4ff3e2a1d9d8f8c1f5a65bcc2b9,porokeratosis actinic,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/dd02b4ff3e2a1d9d8f8c1f5a65bcc2b9.jpg
+3b24865e842419e4efc3fb909c633077,melanoma,mel,True,1,6,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3b24865e842419e4efc3fb909c633077.jpg
+1ecd46ecb902f7b2a9e32d233968f8f2,granuloma pyogenic,vasc,True,0,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/1ecd46ecb902f7b2a9e32d233968f8f2.jpg
+7200dfb344d1c161b36c83598445e35d,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/7200dfb344d1c161b36c83598445e35d.jpg
+950f4808e8fe4427aaf3e549d6d91878,pilar cyst,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/950f4808e8fe4427aaf3e549d6d91878.jpg
+94646305d86635230c4eb1763bb043bc,basal cell carcinoma,bcc,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/94646305d86635230c4eb1763bb043bc.jpg
+4c4ee394e3bd1da54bdec11874990b30,mycosis fungoides,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/4c4ee394e3bd1da54bdec11874990b30.jpg
+6a42b572581dc870a1cfe3f15e7d5da8,prurigo nodularis,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6a42b572581dc870a1cfe3f15e7d5da8.jpg
+600bd472e7708f015c0096195e94925d,fordyce spots,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/600bd472e7708f015c0096195e94925d.jpg
+a4df5fa2bab38ee98922e0fbc586b93f,basal cell carcinoma,bcc,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a4df5fa2bab38ee98922e0fbc586b93f.jpg
+5996d25125933179e1ecea64715deb45,milia,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5996d25125933179e1ecea64715deb45.jpg
+dc8b1d07cb9d4b4f4097807e29d045c3,mycosis fungoides,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/dc8b1d07cb9d4b4f4097807e29d045c3.jpg
+f572e5651308344736436bc960bb3393,porokeratosis actinic,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/f572e5651308344736436bc960bb3393.jpg
+4ee44e55d4ba975e0e3b5fa22a6f7ccf,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/4ee44e55d4ba975e0e3b5fa22a6f7ccf.jpg
+ddf80e12a4f947bde6fc3588009d44f1,syringoma,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ddf80e12a4f947bde6fc3588009d44f1.jpg
+e3727c5b4b75f017baf1aba0aad019e7,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e3727c5b4b75f017baf1aba0aad019e7.jpg
+7091705f9c33843e3a354eee3895e958,basal cell carcinoma,bcc,True,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/7091705f9c33843e3a354eee3895e958.jpg
+8d94801522438510b44bbfa73fd4a541,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/8d94801522438510b44bbfa73fd4a541.jpg
+80fae42f56a81c24eae2a8d3152ae6c3,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/80fae42f56a81c24eae2a8d3152ae6c3.jpg
+1dadc6ac2b9b2dcb6a99a50c0bacdd63,milia,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/1dadc6ac2b9b2dcb6a99a50c0bacdd63.jpg
+fb3bf1757f6bd6d57eeec70ca910e8e7,naevus comedonicus,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/fb3bf1757f6bd6d57eeec70ca910e8e7.jpg
+e9ad55d2f13c5dbada7b02cb369c7849,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e9ad55d2f13c5dbada7b02cb369c7849.jpg
+8cb3945cf58f8e5540208408a50b5827,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/8cb3945cf58f8e5540208408a50b5827.jpg
+aea33f41d93dbd5aa59131a57c001714,melanoma,mel,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/aea33f41d93dbd5aa59131a57c001714.jpg
+eab91c11e20398a89c454717dc5eaa94,melanoma,mel,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/eab91c11e20398a89c454717dc5eaa94.jpg
+72430e826363a44a2f9d5dd7e88aed64,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/72430e826363a44a2f9d5dd7e88aed64.jpg
+c2caca35984332f9587fecb2774253a0,prurigo nodularis,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c2caca35984332f9587fecb2774253a0.jpg
+162eccb0893416383718762a7b054880,prurigo nodularis,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/162eccb0893416383718762a7b054880.jpg
+5041af68a1e046acff0fc93da11de68f,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5041af68a1e046acff0fc93da11de68f.jpg
+26628fb7dc4341b5ac2ef37525925fe0,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/26628fb7dc4341b5ac2ef37525925fe0.jpg
+6f197431cd2d540ed3c5c8c6a5296d54,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6f197431cd2d540ed3c5c8c6a5296d54.jpg
+742240c1e0ffde54e577d0238688c3cc,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/742240c1e0ffde54e577d0238688c3cc.jpg
+0726e8d399fbff097140bd2c70fdc78c,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/0726e8d399fbff097140bd2c70fdc78c.jpg
+4244aa38c25c2366ba048ed5711b9952,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/4244aa38c25c2366ba048ed5711b9952.jpg
+082e7482504084c98c2262a38b0ecbd3,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/082e7482504084c98c2262a38b0ecbd3.jpg
+6b42d830bd4d056066a4dd86bd0f9ea5,syringoma,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6b42d830bd4d056066a4dd86bd0f9ea5.jpg
+8972c76e23d9f6d7c301532573961b99,melanoma,mel,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/8972c76e23d9f6d7c301532573961b99.jpg
+df53b37a24059f861759c6d31d69830a,dermatofibroma,df,True,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/df53b37a24059f861759c6d31d69830a.jpg
+73805175a14b46a6d5e645294186402d,syringoma,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/73805175a14b46a6d5e645294186402d.jpg
+b7ccee8c91bd6ecd6d7ce5b66e4513c2,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/b7ccee8c91bd6ecd6d7ce5b66e4513c2.jpg
+cf7bb4757a021906dc6f9b29bccb31c5,actinic keratosis,akiec,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/cf7bb4757a021906dc6f9b29bccb31c5.jpg
+5f1a4d80fdc87563f3cc7174241c3477,basal cell carcinoma,bcc,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5f1a4d80fdc87563f3cc7174241c3477.jpg
+cd10a42d92d2d276fcf5d02284916e11,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/cd10a42d92d2d276fcf5d02284916e11.jpg
+c7aac9b9850c541b1cf2619c7cec8d06,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c7aac9b9850c541b1cf2619c7cec8d06.jpg
+e52416971eb5fe8007cc8bb3de59457a,mycosis fungoides,,False,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e52416971eb5fe8007cc8bb3de59457a.jpg
+ea2d3af76bbd9961ebd38d47af57ac47,basal cell carcinoma,bcc,True,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ea2d3af76bbd9961ebd38d47af57ac47.jpg
+74bc180ce4619e21a8a8d425c4e86765,melanoma,mel,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/74bc180ce4619e21a8a8d425c4e86765.jpg
+a53466176187c41d414de8c9874bd4ce,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a53466176187c41d414de8c9874bd4ce.jpg
+da44dfe7542fae98d719847a09822777,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/da44dfe7542fae98d719847a09822777.jpg
+e969d2602934e10e0e174749e66d2d99,granuloma pyogenic,vasc,True,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e969d2602934e10e0e174749e66d2d99.jpg
+730e946083fd36c5e8722f88c178a1a6,squamous cell carcinoma,,False,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/730e946083fd36c5e8722f88c178a1a6.jpg
+040794ad6904c725fad83ba619ee853b,syringoma,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/040794ad6904c725fad83ba619ee853b.jpg
+093fcc49c98d314303ba07aa0d6c1348,actinic keratosis,akiec,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/093fcc49c98d314303ba07aa0d6c1348.jpg
+2a40e05f47c6754d9f2ba7707d8f5cde,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/2a40e05f47c6754d9f2ba7707d8f5cde.jpg
+6f80b9e7e26fb1ae973ec6d83924e20d,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6f80b9e7e26fb1ae973ec6d83924e20d.jpg
+0e9244cef45446c410b7eb5ba03ab008,mucous cyst,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/0e9244cef45446c410b7eb5ba03ab008.jpg
+570bb039a6f13ce828d8a1551623a513,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/570bb039a6f13ce828d8a1551623a513.jpg
+5f789231cfe92cef1737d0da94bfdad2,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5f789231cfe92cef1737d0da94bfdad2.jpg
+b8ed051cda5c50d697175212fb3d1860,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/b8ed051cda5c50d697175212fb3d1860.jpg
+7673dccf4286755cef8cf26f19b2822e,granuloma pyogenic,vasc,True,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/7673dccf4286755cef8cf26f19b2822e.jpg
+850f18a45b3fcbcd8b5020cc07273d91,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/850f18a45b3fcbcd8b5020cc07273d91.jpg
+a9774d79170b2b5fef7627127f7ac524,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a9774d79170b2b5fef7627127f7ac524.jpg
+6af0a95515b388eac5fa547ca8f8e931,melanoma,mel,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6af0a95515b388eac5fa547ca8f8e931.jpg
+1f58fcc8c354bd3c8277824f2abc6d0f,fordyce spots,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/1f58fcc8c354bd3c8277824f2abc6d0f.jpg
+dace9bdc930a19b89e9ba6891526e7af,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/dace9bdc930a19b89e9ba6891526e7af.jpg
+24460d390414317863f266f00bdae501,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/24460d390414317863f266f00bdae501.jpg
+5f38887af8d1b6c7eeb6e5d1dc98db86,pilomatricoma,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5f38887af8d1b6c7eeb6e5d1dc98db86.jpg
+705a7638cbb13d0d7b36887f9ef20625,porokeratosis actinic,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/705a7638cbb13d0d7b36887f9ef20625.jpg
+2c55416b24b17cbfc05fc156f8c97ae4,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/2c55416b24b17cbfc05fc156f8c97ae4.jpg
+6b94df92b1599ca1a2be6f6381646c6d,milia,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6b94df92b1599ca1a2be6f6381646c6d.jpg
+7cd58d112f623644c0914d53b1e99d5c,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/7cd58d112f623644c0914d53b1e99d5c.jpg
+0bf6cc45eab476c2cd8e89f246ecb9da,syringoma,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/0bf6cc45eab476c2cd8e89f246ecb9da.jpg
+753b9abb38fc058f9f517490ff9bd4c7,naevus comedonicus,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/753b9abb38fc058f9f517490ff9bd4c7.jpg
+127295a4be6d014be0eb23ffc6da700d,mycosis fungoides,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/127295a4be6d014be0eb23ffc6da700d.jpg
+90022c24071c11e07fee084bc45d5262,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/90022c24071c11e07fee084bc45d5262.jpg
+b7c0b4a250c186452004b6515689bf1d,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/b7c0b4a250c186452004b6515689bf1d.jpg
+6232e9e0d448b950b9adac2b83a05710,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6232e9e0d448b950b9adac2b83a05710.jpg
+6dab8f115db4ece5613a6aae83280ab0,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6dab8f115db4ece5613a6aae83280ab0.jpg
+5423e2d3ad68054e7b51e27e146fddca,basal cell carcinoma,bcc,True,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5423e2d3ad68054e7b51e27e146fddca.jpg
+9ae2146c6383515a25d6d1938554351c,kaposi sarcoma,,False,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9ae2146c6383515a25d6d1938554351c.jpg
+92f8f7f3126dbb65a601e1734fe4d8c8,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/92f8f7f3126dbb65a601e1734fe4d8c8.jpg
+75d7f57d6270a3c90ba039c088053432,telangiectases,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/75d7f57d6270a3c90ba039c088053432.jpg
+89d26d163983669c7e2e5babbeb97bfe,fordyce spots,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/89d26d163983669c7e2e5babbeb97bfe.jpg
+1695bd10a336ec55c2ef289b51b8b43a,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/1695bd10a336ec55c2ef289b51b8b43a.jpg
+9aaef41b9332298c3e98b4ee33e39fb5,melanoma,mel,True,1,6,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9aaef41b9332298c3e98b4ee33e39fb5.jpg
+6d0affbbec4ddf9ec58147e7289d3d48,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6d0affbbec4ddf9ec58147e7289d3d48.jpg
+915d7fa381560d5b77f1e37cd1c37206,basal cell carcinoma,bcc,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/915d7fa381560d5b77f1e37cd1c37206.jpg
+8c49760c0ad3370dba17aa9ced6b12d6,prurigo nodularis,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/8c49760c0ad3370dba17aa9ced6b12d6.jpg
+053a5ee87f2fc71f07e99a25fd379210,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/053a5ee87f2fc71f07e99a25fd379210.jpg
+597405f862fa1572fc379136159aba3a,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/597405f862fa1572fc379136159aba3a.jpg
+6040cdfd051a5e48f578a00142817ba2,porokeratosis of mibelli,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6040cdfd051a5e48f578a00142817ba2.jpg
+ccac742910bc9649b0651d9fec0aedba,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ccac742910bc9649b0651d9fec0aedba.jpg
+9c98f36a6fcf2f246bf8ee3f3ef444b3,kaposi sarcoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9c98f36a6fcf2f246bf8ee3f3ef444b3.jpg
+a5835042f19548325acc05bc374b429c,prurigo nodularis,,False,0,6,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a5835042f19548325acc05bc374b429c.jpg
+9be1c35d4935b39e6f8e9167236909b9,syringoma,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9be1c35d4935b39e6f8e9167236909b9.jpg
+46d0b60ab14b134341ad87bae08e4755,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/46d0b60ab14b134341ad87bae08e4755.jpg
+b0b5f5950d2fda0eed8304ea18eef430,actinic keratosis,akiec,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/b0b5f5950d2fda0eed8304ea18eef430.jpg
+4abb58edf1576fd9007b80b56a0d78ed,prurigo nodularis,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/4abb58edf1576fd9007b80b56a0d78ed.jpg
+6abd190e1ce339a018ef0776f530678f,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6abd190e1ce339a018ef0776f530678f.jpg
+7e70403ded2394eaac014fd61a56edec,prurigo nodularis,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/7e70403ded2394eaac014fd61a56edec.jpg
+fdb5f19a252508ddc849272975161099,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/fdb5f19a252508ddc849272975161099.jpg
+d10dfbefc8303b80b1d7e8b661506da0,melanoma,mel,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d10dfbefc8303b80b1d7e8b661506da0.jpg
+4978a6b94f69b38e5a0fe45857242f45,squamous cell carcinoma,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/4978a6b94f69b38e5a0fe45857242f45.jpg
+15c17dd8690a6396dc5c85f0bf63d0db,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/15c17dd8690a6396dc5c85f0bf63d0db.jpg
+aad33b33ed190972cc96d5705e276a25,prurigo nodularis,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/aad33b33ed190972cc96d5705e276a25.jpg
+756b24ca24f44a02a098370acdc3ab16,prurigo nodularis,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/756b24ca24f44a02a098370acdc3ab16.jpg
+d0209679a11e528d9144c27be925d9ea,syringoma,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d0209679a11e528d9144c27be925d9ea.jpg
+8f103b8f8623f45d44e6df4b9b71c181,granuloma pyogenic,vasc,True,0,6,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/8f103b8f8623f45d44e6df4b9b71c181.jpg
+9f3207b72146e9dff36260970e84bbb3,squamous cell carcinoma,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9f3207b72146e9dff36260970e84bbb3.jpg
+f1135101625abee46f1260f3e11bc6c1,syringoma,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/f1135101625abee46f1260f3e11bc6c1.jpg
+0a1ca67fbbf7047acbf7c684694cf688,lymphangioma,,False,0,6,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/0a1ca67fbbf7047acbf7c684694cf688.jpg
+1042a7f8cbc0d4b9e5a0e151d702ddc1,naevus comedonicus,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/1042a7f8cbc0d4b9e5a0e151d702ddc1.jpg
+2f269eeeca0c01edeaae2f7cac656a6e,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/2f269eeeca0c01edeaae2f7cac656a6e.jpg
+f7e7fb15ba1bfabcf68bcd62528f76a8,squamous cell carcinoma,,False,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/f7e7fb15ba1bfabcf68bcd62528f76a8.jpg
+2da01a06b7835f458d8b27ccf5302cc2,granuloma pyogenic,vasc,True,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/2da01a06b7835f458d8b27ccf5302cc2.jpg
+2f099878d4b075006456a8456544b74b,mycosis fungoides,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/2f099878d4b075006456a8456544b74b.jpg
+9ed2f9f8b8e8ef7dce95d40937b9fe37,syringoma,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9ed2f9f8b8e8ef7dce95d40937b9fe37.jpg
+d1603db4f4b5efc013984ee9bcaa6b06,congenital nevus,nv,True,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d1603db4f4b5efc013984ee9bcaa6b06.jpg
+5492bcfe87eb32401225a4ababbdad52,melanoma,mel,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5492bcfe87eb32401225a4ababbdad52.jpg
+b46271e7c6f703060101f39d44a5b301,porokeratosis actinic,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/b46271e7c6f703060101f39d44a5b301.jpg
+5c09ddbff7039f44a9a20b0dda41c7e8,fordyce spots,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5c09ddbff7039f44a9a20b0dda41c7e8.jpg
+1d8fcc49e4dda6868fcf76916fc14405,melanoma,mel,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/1d8fcc49e4dda6868fcf76916fc14405.jpg
+625a3d389090a29849a40ea3b68bb1fe,mycosis fungoides,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/625a3d389090a29849a40ea3b68bb1fe.jpg
+37de8e0406609884c1140bf660798d40,melanoma,mel,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/37de8e0406609884c1140bf660798d40.jpg
+ecd97fd36f39e9fd52f09f50c3dc59b5,melanoma,mel,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ecd97fd36f39e9fd52f09f50c3dc59b5.jpg
+bb08f7f37bd50c097aebe0629f93217d,lymphangioma,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/bb08f7f37bd50c097aebe0629f93217d.jpg
+aae474e9c797f5bd5cd7956b479e6622,basal cell carcinoma,bcc,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/aae474e9c797f5bd5cd7956b479e6622.jpg
+4e323d9190bf5f2ac5b9e53657c599ee,prurigo nodularis,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/4e323d9190bf5f2ac5b9e53657c599ee.jpg
+870637b4dcb26996ddbaf4783a0ef343,granuloma pyogenic,vasc,True,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/870637b4dcb26996ddbaf4783a0ef343.jpg
+a9cf89ae9b5e280cbf70065d6662cf79,prurigo nodularis,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a9cf89ae9b5e280cbf70065d6662cf79.jpg
+d6166c9947e7e99915ff4d6907ddec44,mycosis fungoides,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d6166c9947e7e99915ff4d6907ddec44.jpg
+63fa1657ec59b3543186533ea4b04c03,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/63fa1657ec59b3543186533ea4b04c03.jpg
+9e9056fd822eb40e875da5573b284c7e,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9e9056fd822eb40e875da5573b284c7e.jpg
+2a2b8a3357e28cdb445ca00168843970,actinic keratosis,akiec,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/2a2b8a3357e28cdb445ca00168843970.jpg
+470f02cae19495aeb5354e41720cc311,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/470f02cae19495aeb5354e41720cc311.jpg
+efc3f78778508079ddf1b39b9f09483d,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/efc3f78778508079ddf1b39b9f09483d.jpg
+a1a72809c749cbfb7f886309882b8a13,mycosis fungoides,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a1a72809c749cbfb7f886309882b8a13.jpg
+b12942fe22a3ec7bf64c0a4d58776551,squamous cell carcinoma,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/b12942fe22a3ec7bf64c0a4d58776551.jpg
+ef17650011124f49e46276a96cd95e84,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ef17650011124f49e46276a96cd95e84.jpg
+a938b67b207fff9f8b7f4366111e45d4,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a938b67b207fff9f8b7f4366111e45d4.jpg
+eff97945f1197b87aed23d64f2772591,kaposi sarcoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/eff97945f1197b87aed23d64f2772591.jpg
+c715f3d6d0fdbcfa111d18774c6fde12,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c715f3d6d0fdbcfa111d18774c6fde12.jpg
+ec2f0cecc946b1908d0710666dbf5c97,mucous cyst,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ec2f0cecc946b1908d0710666dbf5c97.jpg
+16cdd6326e6e7f35c91147f0a282330e,prurigo nodularis,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/16cdd6326e6e7f35c91147f0a282330e.jpg
+77573a3b26f820e4c9a4cce7608d1d77,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/77573a3b26f820e4c9a4cce7608d1d77.jpg
+78f71a3a8abdeba82370a839e8aae1c9,dermatofibroma,df,True,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/78f71a3a8abdeba82370a839e8aae1c9.jpg
+ef83ef20359255fff56ca58d9e8b9797,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ef83ef20359255fff56ca58d9e8b9797.jpg
+3ea363b923f2da47e9d4a12c5b093448,prurigo nodularis,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3ea363b923f2da47e9d4a12c5b093448.jpg
+2dc262a2cfe7ec4b3d15971b9b391808,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/2dc262a2cfe7ec4b3d15971b9b391808.jpg
+5832419baf0cbfefcac35578a40fa5a5,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5832419baf0cbfefcac35578a40fa5a5.jpg
+da90292bc5bfffe960bd3c3d4767a846,granuloma pyogenic,vasc,True,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/da90292bc5bfffe960bd3c3d4767a846.jpg
+4213b1f75d491c3b253975caed41d6de,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/4213b1f75d491c3b253975caed41d6de.jpg
+5d397d83fe773d3f20229663f2df0db2,pilomatricoma,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5d397d83fe773d3f20229663f2df0db2.jpg
+f738a3210d3c0638ba1acfafb7f3b7dd,porokeratosis actinic,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/f738a3210d3c0638ba1acfafb7f3b7dd.jpg
+7b9136b93d147a484a1470a77169aee0,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/7b9136b93d147a484a1470a77169aee0.jpg
+dfdf97f163cb5f16f9828b6f650d71b6,naevus comedonicus,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/dfdf97f163cb5f16f9828b6f650d71b6.jpg
+2a4d059a9c13d12cc9a03c17fbac5a4e,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/2a4d059a9c13d12cc9a03c17fbac5a4e.jpg
+e063d2152e55e9676e86832ccbc65957,kaposi sarcoma,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e063d2152e55e9676e86832ccbc65957.jpg
+46ec8b55f260a816350c83fffe36d2c5,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/46ec8b55f260a816350c83fffe36d2c5.jpg
+33a095ba2816c5f72392a929dbf177eb,kaposi sarcoma,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/33a095ba2816c5f72392a929dbf177eb.jpg
+5199cceebe2d23bbae855ea7dda2418b,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5199cceebe2d23bbae855ea7dda2418b.jpg
+25952138ba4b5bb4b7d87c0391d74ffc,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/25952138ba4b5bb4b7d87c0391d74ffc.jpg
+f5f280a94bc4b253a6dc3568f388c6a3,syringoma,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/f5f280a94bc4b253a6dc3568f388c6a3.jpg
+aba2c3ec9c4fba92da45793c80e87a2c,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/aba2c3ec9c4fba92da45793c80e87a2c.jpg
+af64774e30b2dc701e3f2a88348a78dc,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/af64774e30b2dc701e3f2a88348a78dc.jpg
+2fb99937ca6b73a7902fbd118e056d92,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/2fb99937ca6b73a7902fbd118e056d92.jpg
+f9bddb7ca61918b457111494fbb48d4f,kaposi sarcoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/f9bddb7ca61918b457111494fbb48d4f.jpg
+427ead6a4a387f589cde427f04168e32,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/427ead6a4a387f589cde427f04168e32.jpg
+c8c8ae17619e647185103a7715f45d67,granuloma pyogenic,vasc,True,0,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c8c8ae17619e647185103a7715f45d67.jpg
+75c795c2fad2f6a2444c686fa5467041,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/75c795c2fad2f6a2444c686fa5467041.jpg
+8dd585e3b400da6217d858015b2fcf2a,mycosis fungoides,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/8dd585e3b400da6217d858015b2fcf2a.jpg
+41169ebef5fa15937f0eefb98d81339c,prurigo nodularis,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/41169ebef5fa15937f0eefb98d81339c.jpg
+20f7ea1d862e171c7484895a7fe8a818,syringoma,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/20f7ea1d862e171c7484895a7fe8a818.jpg
+0639e79ac41e8de5cceee9f84b729b0e,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/0639e79ac41e8de5cceee9f84b729b0e.jpg
+1035f09922e702b21f1650279ff4a0ab,pilar cyst,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/1035f09922e702b21f1650279ff4a0ab.jpg
+673e2daccb06374f11b9bf5110fb9550,mycosis fungoides,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/673e2daccb06374f11b9bf5110fb9550.jpg
+3e9e422aca2163c9c46222bd6517432f,mycosis fungoides,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3e9e422aca2163c9c46222bd6517432f.jpg
+ee55ddd3005fc2d998337343c5da8be5,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ee55ddd3005fc2d998337343c5da8be5.jpg
+32f9baf164c8c1ced611cba6def3b2d8,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/32f9baf164c8c1ced611cba6def3b2d8.jpg
+a062bfcbf1ae9d598ad9848f93b3d8e3,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a062bfcbf1ae9d598ad9848f93b3d8e3.jpg
+dec2d1ae044897a3eae71fae8a9bc154,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/dec2d1ae044897a3eae71fae8a9bc154.jpg
+40b9006b90679ab5560ebe3ce1a589a1,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/40b9006b90679ab5560ebe3ce1a589a1.jpg
+b41744abc102ddd0ff8cc3b44ad39b01,squamous cell carcinoma,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/b41744abc102ddd0ff8cc3b44ad39b01.jpg
+296ec4776e89a65ce8e262ed545ed4bb,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/296ec4776e89a65ce8e262ed545ed4bb.jpg
+3f0c7f7661b1866339142aa830c3ca7e,prurigo nodularis,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3f0c7f7661b1866339142aa830c3ca7e.jpg
+09890e72772d3ca35764342f06c15281,actinic keratosis,akiec,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/09890e72772d3ca35764342f06c15281.jpg
+ebd661169e9b0dd0fdc2c0e7ac940a43,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ebd661169e9b0dd0fdc2c0e7ac940a43.jpg
+d13f055c1cee6e49064e786901a6a2fe,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d13f055c1cee6e49064e786901a6a2fe.jpg
+ffd7f005115373b98a9a19ebae1ee863,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ffd7f005115373b98a9a19ebae1ee863.jpg
+edf35e6b539a3e45719abf48ea368744,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/edf35e6b539a3e45719abf48ea368744.jpg
+7f3b68d20e7808a70f81e5e9e5e53908,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/7f3b68d20e7808a70f81e5e9e5e53908.jpg
+b0595057ec163a15e2f19596e609b505,squamous cell carcinoma,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/b0595057ec163a15e2f19596e609b505.jpg
+4318855fe96f387a94755b9c1bd9c558,syringoma,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/4318855fe96f387a94755b9c1bd9c558.jpg
+3c5d787717c16f2982da3d2895219756,syringoma,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3c5d787717c16f2982da3d2895219756.jpg
+e89c3964e21e13fbd832f844f6a2bc6e,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e89c3964e21e13fbd832f844f6a2bc6e.jpg
+4f6a5613c13cc3956c17aef8248afca4,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/4f6a5613c13cc3956c17aef8248afca4.jpg
+2c67bb33d774f18d4ddec29f0147e08a,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/2c67bb33d774f18d4ddec29f0147e08a.jpg
+29a5a58978fd6d98aaf9c55253bb8444,syringoma,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/29a5a58978fd6d98aaf9c55253bb8444.jpg
+d07c72725b477a834d439eef3450d830,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d07c72725b477a834d439eef3450d830.jpg
+3cad5987e866f996065cce3887d5f309,syringoma,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3cad5987e866f996065cce3887d5f309.jpg
+bd70e00d188e7ef98bf9e7edaaff752e,melanoma,mel,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/bd70e00d188e7ef98bf9e7edaaff752e.jpg
+a15b63b8b1cbecfb8f88fc766b204b9f,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a15b63b8b1cbecfb8f88fc766b204b9f.jpg
+3fea7ef3b544f4e5a8cfc3a6e4ce70c2,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3fea7ef3b544f4e5a8cfc3a6e4ce70c2.jpg
+ae533866f580d4c8e99972015cc16482,prurigo nodularis,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ae533866f580d4c8e99972015cc16482.jpg
+ee9728f1e771a1922abe13af66282b41,basal cell carcinoma,bcc,True,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ee9728f1e771a1922abe13af66282b41.jpg
+a50b0037bf32e070914a5740f8db7a8b,squamous cell carcinoma,,False,1,6,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a50b0037bf32e070914a5740f8db7a8b.jpg
+67f3fd31b44095d4a74fbe9a08f47ff2,prurigo nodularis,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/67f3fd31b44095d4a74fbe9a08f47ff2.jpg
+23733ccaf3cc5d720585930f3ac1b7e1,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/23733ccaf3cc5d720585930f3ac1b7e1.jpg
+0dfef32f62e52aa8133b7434ab2aed56,granuloma pyogenic,vasc,True,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/0dfef32f62e52aa8133b7434ab2aed56.jpg
+e7b64e348cdf955f7910cbd044ddaf31,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e7b64e348cdf955f7910cbd044ddaf31.jpg
+d04699fc9e876ddd627d102570694a0c,mycosis fungoides,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d04699fc9e876ddd627d102570694a0c.jpg
+e7d8041456e4bd33b3278835e6f8aa82,mucous cyst,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e7d8041456e4bd33b3278835e6f8aa82.jpg
+d2506151428601cd8566330c781f82e0,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d2506151428601cd8566330c781f82e0.jpg
+a7b369363d6ef8a79b56bdb8629214f9,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a7b369363d6ef8a79b56bdb8629214f9.jpg
+ddb15beb69fc4276b74a948a00eed2c8,melanoma,mel,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ddb15beb69fc4276b74a948a00eed2c8.jpg
+4321628c680d97fc661d86f1522b82c2,lymphangioma,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/4321628c680d97fc661d86f1522b82c2.jpg
+c1dd528ef78088a6a2d2a6caf7913fdd,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c1dd528ef78088a6a2d2a6caf7913fdd.jpg
+5f5834848e3b14da13ede7598b0d644b,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5f5834848e3b14da13ede7598b0d644b.jpg
+1c3062d54736f7f956f4764021f4dfbb,naevus comedonicus,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/1c3062d54736f7f956f4764021f4dfbb.jpg
+8aafd44ba6e441f308962a6844c60b66,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/8aafd44ba6e441f308962a6844c60b66.jpg
+0e2a24d28767bea1a4a37d1c6a4d4f31,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/0e2a24d28767bea1a4a37d1c6a4d4f31.jpg
+219e480ba14792d239a27406ecd87cbb,squamous cell carcinoma,,False,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/219e480ba14792d239a27406ecd87cbb.jpg
+6659ec026b3e414caa2a5eae68420af7,prurigo nodularis,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6659ec026b3e414caa2a5eae68420af7.jpg
+ad2b7dbf614fefe443c43c66aa8a9c01,syringoma,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ad2b7dbf614fefe443c43c66aa8a9c01.jpg
+032b3adb839c23047aedc87707ff978e,basal cell carcinoma,bcc,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/032b3adb839c23047aedc87707ff978e.jpg
+5478f8cd73550540ee5bea104283b127,prurigo nodularis,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5478f8cd73550540ee5bea104283b127.jpg
+fe0d0f2a52c0dd67cdeef523867e4a0b,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/fe0d0f2a52c0dd67cdeef523867e4a0b.jpg
+f8e06f1415d340c7de7d37bfa5119d88,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/f8e06f1415d340c7de7d37bfa5119d88.jpg
+d7a3f8815bbe6291f72016de0d4a74d9,mucous cyst,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d7a3f8815bbe6291f72016de0d4a74d9.jpg
+0a8c508e4a72587b6907f48157aade40,kaposi sarcoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/0a8c508e4a72587b6907f48157aade40.jpg
+a49c0cf6f345b780d831a6190299fc23,squamous cell carcinoma,,False,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a49c0cf6f345b780d831a6190299fc23.jpg
+b2ac57db2a7c0162ce96690f98d67bc0,telangiectases,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/b2ac57db2a7c0162ce96690f98d67bc0.jpg
+6c44eaf42cb3c29b2aa888048e980dcf,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6c44eaf42cb3c29b2aa888048e980dcf.jpg
+439bb574cde699bdfba6fdb28e2a79ef,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/439bb574cde699bdfba6fdb28e2a79ef.jpg
+6dd76797185a717715a04206f5151d8f,squamous cell carcinoma,,False,1,6,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6dd76797185a717715a04206f5151d8f.jpg
+518264d189db5695195a516892b7a3f0,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/518264d189db5695195a516892b7a3f0.jpg
+77600e56f1cbfff3637dc43c4d8c44f0,mycosis fungoides,,False,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/77600e56f1cbfff3637dc43c4d8c44f0.jpg
+ab6f88d273564516c297046fe9ad1c81,kaposi sarcoma,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ab6f88d273564516c297046fe9ad1c81.jpg
+89867feafae04841becf921893861722,basal cell carcinoma,bcc,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/89867feafae04841becf921893861722.jpg
+829287721009574e474169c48068f412,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/829287721009574e474169c48068f412.jpg
+8ba5d48405d01accc3a218693a049ae9,mycosis fungoides,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/8ba5d48405d01accc3a218693a049ae9.jpg
+bc3500ccd85dc7cb5187a997ceaa6013,naevus comedonicus,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/bc3500ccd85dc7cb5187a997ceaa6013.jpg
+19e7cad902144cb742b342bb82b395eb,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/19e7cad902144cb742b342bb82b395eb.jpg
+dbc4723c22330a15613ebc8281d4565a,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/dbc4723c22330a15613ebc8281d4565a.jpg
+66f84860d3920287b8093d95dd49162a,telangiectases,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/66f84860d3920287b8093d95dd49162a.jpg
+3d921ce5a4bb73bebf7f3200257a74c4,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3d921ce5a4bb73bebf7f3200257a74c4.jpg
+de2fe2ef59eae8ce0633efc84d0baef3,melanoma,mel,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/de2fe2ef59eae8ce0633efc84d0baef3.jpg
+038072ab255ee58d9e2d0fd10be20648,squamous cell carcinoma,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/038072ab255ee58d9e2d0fd10be20648.jpg
+a741bce58cf478035b530343f1bd0646,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a741bce58cf478035b530343f1bd0646.jpg
+0393b043e435e566657cf7d61879026c,melanoma,mel,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/0393b043e435e566657cf7d61879026c.jpg
+e38dca5f81f4a14dd13a567fc12db728,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e38dca5f81f4a14dd13a567fc12db728.jpg
+bdea9a2f7ab80e98881388dcf36424e9,squamous cell carcinoma,,False,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/bdea9a2f7ab80e98881388dcf36424e9.jpg
+12cbe66e3a99633092732daf3351b3c2,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/12cbe66e3a99633092732daf3351b3c2.jpg
+e3c75365688405c937c460e674b37a7b,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e3c75365688405c937c460e674b37a7b.jpg
+2e9a44d7373e97c682c937249b38d622,melanoma,mel,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/2e9a44d7373e97c682c937249b38d622.jpg
+7acc9f417f48b3e9d7407bb5257a350f,milia,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/7acc9f417f48b3e9d7407bb5257a350f.jpg
+3be5d580b67406152ee65b85d465db27,prurigo nodularis,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3be5d580b67406152ee65b85d465db27.jpg
+71c4a09c45f80499f9ad30f80c88aeec,syringoma,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/71c4a09c45f80499f9ad30f80c88aeec.jpg
+82f3238e5f8ffd2e01ff93a7f5f50442,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/82f3238e5f8ffd2e01ff93a7f5f50442.jpg
+72a3f43f9ce99eb3a50a57d4c433ad1d,pilar cyst,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/72a3f43f9ce99eb3a50a57d4c433ad1d.jpg
+055e1c055b30cd061a01440a5c1ea26c,syringoma,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/055e1c055b30cd061a01440a5c1ea26c.jpg
+e83a91547ae74f206135f5b5fff97b0e,squamous cell carcinoma,,False,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e83a91547ae74f206135f5b5fff97b0e.jpg
+c51c8a600fe6106f11259769cd416b08,porokeratosis actinic,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c51c8a600fe6106f11259769cd416b08.jpg
+da7e80637a238753e452ad229e578f7a,mycosis fungoides,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/da7e80637a238753e452ad229e578f7a.jpg
+d2e964c0ea88db1b47f3a4dca86a6ebd,mycosis fungoides,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d2e964c0ea88db1b47f3a4dca86a6ebd.jpg
+f4048596275ae97f09ab436b6f568cca,mycosis fungoides,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/f4048596275ae97f09ab436b6f568cca.jpg
+951300e7c91d96b37e90e00932a7722b,basal cell carcinoma,bcc,True,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/951300e7c91d96b37e90e00932a7722b.jpg
+47fdee8c6edf33214c50371b27554356,kaposi sarcoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/47fdee8c6edf33214c50371b27554356.jpg
+5685fad9bba488a5dc410038a15a4972,syringoma,,False,0,6,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5685fad9bba488a5dc410038a15a4972.jpg
+e49241d66b386c9dacfcb585c3344656,mycosis fungoides,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e49241d66b386c9dacfcb585c3344656.jpg
+889a8ed4164c01992b4981e78597a29a,melanoma,mel,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/889a8ed4164c01992b4981e78597a29a.jpg
+de608b752927ceeabb7bac264a52942d,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/de608b752927ceeabb7bac264a52942d.jpg
+6c17d9fbcaad3e4db96f91d00618bec5,actinic keratosis,akiec,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6c17d9fbcaad3e4db96f91d00618bec5.jpg
+3b857a6099ad337af98808486eb39ec5,prurigo nodularis,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3b857a6099ad337af98808486eb39ec5.jpg
+8d174b4b3e6f130f7e3d337a7c441b55,mycosis fungoides,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/8d174b4b3e6f130f7e3d337a7c441b55.jpg
+bfeeff0ed90def231162cac66c3d025d,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/bfeeff0ed90def231162cac66c3d025d.jpg
+7a1e80752dc0c647160ab12c6a1393db,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/7a1e80752dc0c647160ab12c6a1393db.jpg
+53f7dbf331f5eee075a7ad7d14eb6733,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/53f7dbf331f5eee075a7ad7d14eb6733.jpg
+b394018dd777aaf58edc5504b52ed1b7,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/b394018dd777aaf58edc5504b52ed1b7.jpg
+079f0432663b4144b93a6a0403fd21ff,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/079f0432663b4144b93a6a0403fd21ff.jpg
+a1a91e5816abf987e5fdcfba5b50cb94,squamous cell carcinoma,,False,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a1a91e5816abf987e5fdcfba5b50cb94.jpg
+2e9c2d4e42018e864eb1d487ffa67b1c,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/2e9c2d4e42018e864eb1d487ffa67b1c.jpg
+a646b94f0637b904e4becca57a2dc26f,melanoma,mel,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a646b94f0637b904e4becca57a2dc26f.jpg
+50bb16c1bfa029e80a55ce64149f3338,mycosis fungoides,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/50bb16c1bfa029e80a55ce64149f3338.jpg
+78f51ee62e0dfefc87761b95ff662334,kaposi sarcoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/78f51ee62e0dfefc87761b95ff662334.jpg
+20851c52ed096af52a69bb5a2670c505,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/20851c52ed096af52a69bb5a2670c505.jpg
+42f27c8b4b58fb34592ae57811e8f6ff,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/42f27c8b4b58fb34592ae57811e8f6ff.jpg
+523b2be73e6902a39f0f44996e8cc60f,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/523b2be73e6902a39f0f44996e8cc60f.jpg
+880e841479be24b7569923e9e4b82ecd,lymphangioma,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/880e841479be24b7569923e9e4b82ecd.jpg
+5ba6e729a29e8a2fbab55a9bcec3f942,granuloma pyogenic,vasc,True,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5ba6e729a29e8a2fbab55a9bcec3f942.jpg
+1cfd4183faea0843fb7be3e3c106c943,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/1cfd4183faea0843fb7be3e3c106c943.jpg
+ac82b001c4a7158056790b014728b5e9,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ac82b001c4a7158056790b014728b5e9.jpg
+5c401681eb1b373ce9d20a8bb1b29422,actinic keratosis,akiec,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5c401681eb1b373ce9d20a8bb1b29422.jpg
+c3994c3b7fc8f7f537ce70972618c80d,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c3994c3b7fc8f7f537ce70972618c80d.jpg
+5ca94c02d89651613468462514c5d23b,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5ca94c02d89651613468462514c5d23b.jpg
+b02895e0d729c9bcecaed2ee070cada9,melanoma,mel,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/b02895e0d729c9bcecaed2ee070cada9.jpg
+c5ebb84482a21015073cebc37b31f515,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c5ebb84482a21015073cebc37b31f515.jpg
+97e86e483f1a77f93c7791310d4687bd,syringoma,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/97e86e483f1a77f93c7791310d4687bd.jpg
+5135dffa4beff7723c875860c0c2d3da,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5135dffa4beff7723c875860c0c2d3da.jpg
+3bf3afa6c145d67e06f6e839b1699a2d,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3bf3afa6c145d67e06f6e839b1699a2d.jpg
+bcf05850a0b064f29cc22f372d9781fd,telangiectases,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/bcf05850a0b064f29cc22f372d9781fd.jpg
+e668628ce95135ab58957a41687fa659,basal cell carcinoma,bcc,True,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e668628ce95135ab58957a41687fa659.jpg
+e668f37499adaead040d7d893e778cc7,melanoma,mel,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e668f37499adaead040d7d893e778cc7.jpg
+45a0207eae8a4305c1030a9ead023953,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/45a0207eae8a4305c1030a9ead023953.jpg
+06c7baa22fc3647a98fc8fe2e2985a77,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/06c7baa22fc3647a98fc8fe2e2985a77.jpg
+cc51c6979e02359fea44e4c7eeb4aee5,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/cc51c6979e02359fea44e4c7eeb4aee5.jpg
+83167c5a26bd4a459c381834ecf97558,basal cell carcinoma,bcc,True,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/83167c5a26bd4a459c381834ecf97558.jpg
+019fde7f8b6aa85f6f0a653707d9aa06,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/019fde7f8b6aa85f6f0a653707d9aa06.jpg
+54aa2f1bf36b27de991db5cd358bde06,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/54aa2f1bf36b27de991db5cd358bde06.jpg
+c78072771a39d4d94d0430cf8ec6dab3,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c78072771a39d4d94d0430cf8ec6dab3.jpg
+134bcfe8b9319c3ebb60bbc560d1c524,prurigo nodularis,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/134bcfe8b9319c3ebb60bbc560d1c524.jpg
+a37ed02cd54e4b530341f7587d4e444a,melanoma,mel,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a37ed02cd54e4b530341f7587d4e444a.jpg
+1b9d4701b4884dc00f912219e0ab2efb,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/1b9d4701b4884dc00f912219e0ab2efb.jpg
+d1ea3ea5e8908baf46fc72644eda51c4,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d1ea3ea5e8908baf46fc72644eda51c4.jpg
+5a6480d3594d735eedf67a29281a1819,mycosis fungoides,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5a6480d3594d735eedf67a29281a1819.jpg
+dc84ce6b158006be88a8b1e4c0d86e99,mycosis fungoides,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/dc84ce6b158006be88a8b1e4c0d86e99.jpg
+938528c2ba772fc83832aeca85171cf2,melanoma,mel,True,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/938528c2ba772fc83832aeca85171cf2.jpg
+4ab6234ead6b243165c53ad33b708d12,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/4ab6234ead6b243165c53ad33b708d12.jpg
+d4e34cb55c84345465f5e931ec4e014e,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d4e34cb55c84345465f5e931ec4e014e.jpg
+3d693b5d710cf6126a29e900f0eb7125,fordyce spots,,False,0,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3d693b5d710cf6126a29e900f0eb7125.jpg
+442efb92b5f59923668f0d2e6316b9cb,melanoma,mel,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/442efb92b5f59923668f0d2e6316b9cb.jpg
+794572175ce2487d073bcbd2d62f2743,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/794572175ce2487d073bcbd2d62f2743.jpg
+b6c5a69dcf3aa856c31aecf6b87aaacb,syringoma,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/b6c5a69dcf3aa856c31aecf6b87aaacb.jpg
+66617b242abb82dcd77cf73970510afa,prurigo nodularis,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/66617b242abb82dcd77cf73970510afa.jpg
+de24cc0b5dc20eccdd67e7a60c8a1fa9,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/de24cc0b5dc20eccdd67e7a60c8a1fa9.jpg
+12beadf56d598891e58be517f3120d2c,milia,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/12beadf56d598891e58be517f3120d2c.jpg
+e789130a814619c1773eef86435153aa,squamous cell carcinoma,,False,1,6,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e789130a814619c1773eef86435153aa.jpg
+b3bc16cf6e0ce8cc7ee9a78ad45d0617,melanoma,mel,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/b3bc16cf6e0ce8cc7ee9a78ad45d0617.jpg
+6d26c54ea783d44f038562bfacbe4043,granuloma pyogenic,vasc,True,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6d26c54ea783d44f038562bfacbe4043.jpg
+fcc3d381d95a1130b70b6bffa8b0dd47,prurigo nodularis,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/fcc3d381d95a1130b70b6bffa8b0dd47.jpg
+2b0732e27770e1466ef1a3d918353a69,actinic keratosis,akiec,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/2b0732e27770e1466ef1a3d918353a69.jpg
+e21ff65f31ffeeca1910c2534ae06649,mycosis fungoides,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e21ff65f31ffeeca1910c2534ae06649.jpg
+e10a18206ceaefd148ed1fec42054dd4,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e10a18206ceaefd148ed1fec42054dd4.jpg
+15ab45bcef4ca5f5ddf2d4305a14f885,kaposi sarcoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/15ab45bcef4ca5f5ddf2d4305a14f885.jpg
+06c312978164d6cc204751b5d7bea2f8,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/06c312978164d6cc204751b5d7bea2f8.jpg
+a96d9f9d604ecca87d59aa89aa84c00a,granuloma pyogenic,vasc,True,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a96d9f9d604ecca87d59aa89aa84c00a.jpg
+01ba602def4506d8bfd5900cccd2ab4d,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/01ba602def4506d8bfd5900cccd2ab4d.jpg
+2e528f4e19ba089633b9ab5ad9719536,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/2e528f4e19ba089633b9ab5ad9719536.jpg
+1d78d91cb196cb45b40c615cbf7a94ff,melanoma,mel,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/1d78d91cb196cb45b40c615cbf7a94ff.jpg
+3fb2b0295e4378c9fda9bdab2d9d1b01,naevus comedonicus,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3fb2b0295e4378c9fda9bdab2d9d1b01.jpg
+6ed58ed2e4c8b378493cd5766f7bad56,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6ed58ed2e4c8b378493cd5766f7bad56.jpg
+2373ea63f44bba2e99c3e0694e868b6c,porokeratosis actinic,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/2373ea63f44bba2e99c3e0694e868b6c.jpg
+06e4ac87a74875f48981ee83302f64b5,syringoma,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/06e4ac87a74875f48981ee83302f64b5.jpg
+782b4fbbebe47fc5535187b65d0b96b7,fordyce spots,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/782b4fbbebe47fc5535187b65d0b96b7.jpg
+98280785c17860f879d21525a92af31f,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/98280785c17860f879d21525a92af31f.jpg
+972f4b68ef802a2cda7cae086253df3f,mycosis fungoides,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/972f4b68ef802a2cda7cae086253df3f.jpg
+688ac2ba9aff76f589c14be2813f9d5f,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/688ac2ba9aff76f589c14be2813f9d5f.jpg
+0e9e79e3884112fdccf813ffebd698ea,melanoma,mel,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/0e9e79e3884112fdccf813ffebd698ea.jpg
+e2ec3ed300a3bae68e03b1a3f5992c5f,basal cell carcinoma,bcc,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e2ec3ed300a3bae68e03b1a3f5992c5f.jpg
+db23f9569e48847986a56b9f015cab17,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/db23f9569e48847986a56b9f015cab17.jpg
+b78caa3aa59d46b632ea17237b3eac54,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/b78caa3aa59d46b632ea17237b3eac54.jpg
+41af89709e2ded0b92e2c6bf0787cb13,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/41af89709e2ded0b92e2c6bf0787cb13.jpg
+6c83bef6f525b8734ecdbd9dd5f0e822,melanoma,mel,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6c83bef6f525b8734ecdbd9dd5f0e822.jpg
+4517c65b158e114b9f6326c027d5e0e7,basal cell carcinoma,bcc,True,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/4517c65b158e114b9f6326c027d5e0e7.jpg
+9a4af186bb85056292ff83dafe1c0dd6,naevus comedonicus,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9a4af186bb85056292ff83dafe1c0dd6.jpg
+9d83cf9b9cc4a03580de63b62ea2a8f0,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9d83cf9b9cc4a03580de63b62ea2a8f0.jpg
+bc17b2b80667945dbbc470f72b152900,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/bc17b2b80667945dbbc470f72b152900.jpg
+4abcc083990e6408c7936f204a913a81,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/4abcc083990e6408c7936f204a913a81.jpg
+692291fbe26955598d023a64256383dd,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/692291fbe26955598d023a64256383dd.jpg
+269b46501e3c6c5d5dcef164a2293698,granuloma pyogenic,vasc,True,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/269b46501e3c6c5d5dcef164a2293698.jpg
+c50113547f82a9ad4d3ce4dc0972a698,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c50113547f82a9ad4d3ce4dc0972a698.jpg
+230294f2e89a02e283b518e42450ea46,mycosis fungoides,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/230294f2e89a02e283b518e42450ea46.jpg
+1aec33dc780057f576a8064deffe9cc8,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/1aec33dc780057f576a8064deffe9cc8.jpg
+a9789ebba82857c54345e95b0f1a5694,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a9789ebba82857c54345e95b0f1a5694.jpg
+c69b810bbe5c2eb7785daa9af3f2b5f8,mycosis fungoides,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c69b810bbe5c2eb7785daa9af3f2b5f8.jpg
+acc320bf2c87c4239617cb186785c4dd,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/acc320bf2c87c4239617cb186785c4dd.jpg
+3b0a85962bfea9a937d4619ef7e3ea37,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3b0a85962bfea9a937d4619ef7e3ea37.jpg
+0e802991cd0257f69f62adedb41152f8,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/0e802991cd0257f69f62adedb41152f8.jpg
+67266657fb927c2a00a1da2ac535a3ce,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/67266657fb927c2a00a1da2ac535a3ce.jpg
+989def5053f967a52780018e95c65b09,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/989def5053f967a52780018e95c65b09.jpg
+08e6d0fd9521a1f97930f81ab511a0ab,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/08e6d0fd9521a1f97930f81ab511a0ab.jpg
+5e7d0cf1d8901eea8361b2be45a6fec2,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5e7d0cf1d8901eea8361b2be45a6fec2.jpg
+67c9271813f07f5311e2cb435a817403,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/67c9271813f07f5311e2cb435a817403.jpg
+c3aa1c21ff0bb61356d49b1006381e90,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c3aa1c21ff0bb61356d49b1006381e90.jpg
+6c11f4d55463565511ddc7596bf004ca,mycosis fungoides,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6c11f4d55463565511ddc7596bf004ca.jpg
+11192bb0867db84d2a2ab4a8cf99a230,kaposi sarcoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/11192bb0867db84d2a2ab4a8cf99a230.jpg
+5f15a814cc5a6ca1db94f5f8c6a14832,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5f15a814cc5a6ca1db94f5f8c6a14832.jpg
+495130692b7ed3c7f9397d9c76e225e3,porokeratosis actinic,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/495130692b7ed3c7f9397d9c76e225e3.jpg
+63d45ab797b56c3f56e8b4bb32d4aac1,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/63d45ab797b56c3f56e8b4bb32d4aac1.jpg
+99c3570d8e954271883159615e7ccbff,basal cell carcinoma,bcc,True,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/99c3570d8e954271883159615e7ccbff.jpg
+94d33e3e531660ec7b4ce779083cc1b3,kaposi sarcoma,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/94d33e3e531660ec7b4ce779083cc1b3.jpg
+67deaaed2a283f6cb162a5ce45f67f7f,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/67deaaed2a283f6cb162a5ce45f67f7f.jpg
+3f5585b2050389844a621e34f98dc191,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3f5585b2050389844a621e34f98dc191.jpg
+b7ff367d07ee32101f5188a34cc142ab,squamous cell carcinoma,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/b7ff367d07ee32101f5188a34cc142ab.jpg
+170c87c679d5e29b4040d544d8887fa3,kaposi sarcoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/170c87c679d5e29b4040d544d8887fa3.jpg
+62def66062d6648a61d4003c4b8ddfd2,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/62def66062d6648a61d4003c4b8ddfd2.jpg
+fb286549b06d7db25a7edb78c8287cf4,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/fb286549b06d7db25a7edb78c8287cf4.jpg
+c6a917a5d74ab6def73579084f791251,melanoma,mel,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c6a917a5d74ab6def73579084f791251.jpg
+fd1fa18a3033459631670d50b9b5bfc9,melanoma,mel,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/fd1fa18a3033459631670d50b9b5bfc9.jpg
+43a4b56ad73ed20ddb1d5936ec77bde8,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/43a4b56ad73ed20ddb1d5936ec77bde8.jpg
+9163c0dc32069e063ef96a82941cccb3,mycosis fungoides,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9163c0dc32069e063ef96a82941cccb3.jpg
+bcee3f63a75e96ba6863ca4ee9544fe7,fordyce spots,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/bcee3f63a75e96ba6863ca4ee9544fe7.jpg
+675abb915f8549449ff6e68bb7d44879,kaposi sarcoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/675abb915f8549449ff6e68bb7d44879.jpg
+cd2ce2950537aa3b8996035ead991d2b,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/cd2ce2950537aa3b8996035ead991d2b.jpg
+3ecd654669814c956f4dfc5a96c2c710,syringoma,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3ecd654669814c956f4dfc5a96c2c710.jpg
+91865b45a367c49a4ee9d990322d4947,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/91865b45a367c49a4ee9d990322d4947.jpg
+2dc34fb7e56f2bf55abb42e76f164eaa,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/2dc34fb7e56f2bf55abb42e76f164eaa.jpg
+cb6e87b6174f470f8e303f7ddefad7f5,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/cb6e87b6174f470f8e303f7ddefad7f5.jpg
+b18b6e010b16dcee28deb5160b13b1e1,basal cell carcinoma,bcc,True,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/b18b6e010b16dcee28deb5160b13b1e1.jpg
+91c13b3c952550f97adc320b51b10557,basal cell carcinoma,bcc,True,1,6,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/91c13b3c952550f97adc320b51b10557.jpg
+1092acf28a8180d8dad85e634a9bddca,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/1092acf28a8180d8dad85e634a9bddca.jpg
+d01ee1734e42fb0e876e2b872d0e1145,actinic keratosis,akiec,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d01ee1734e42fb0e876e2b872d0e1145.jpg
+04601797e5ed66f335c11ed3bec4a33f,milia,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/04601797e5ed66f335c11ed3bec4a33f.jpg
+f6d1989ae192d7906a36dc2fca793ad8,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/f6d1989ae192d7906a36dc2fca793ad8.jpg
+bbca2441e0c4ab4833a5796a9b9da0e4,prurigo nodularis,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/bbca2441e0c4ab4833a5796a9b9da0e4.jpg
+61dc5a89e18cc03cdc9594a18bfe3c84,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/61dc5a89e18cc03cdc9594a18bfe3c84.jpg
+90606b9f69738c8a03151403d200b8f6,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/90606b9f69738c8a03151403d200b8f6.jpg
+5532bbc902f5d50f6f8a972016bcf04f,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5532bbc902f5d50f6f8a972016bcf04f.jpg
+42ca868d015f5b088e3bfbd28db1621f,squamous cell carcinoma,,False,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/42ca868d015f5b088e3bfbd28db1621f.jpg
+59cec610d77760c3dd5033b39e41f11b,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/59cec610d77760c3dd5033b39e41f11b.jpg
+45119bcf9dab198dfdfa04b14736c240,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/45119bcf9dab198dfdfa04b14736c240.jpg
+fae9e45f33c9d86f911a3d41d9c19145,pilar cyst,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/fae9e45f33c9d86f911a3d41d9c19145.jpg
+29a86d89608e63ccfc57b1e40c827ead,melanoma,mel,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/29a86d89608e63ccfc57b1e40c827ead.jpg
+185942f8efd8a8c00a3b7b42096f458b,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/185942f8efd8a8c00a3b7b42096f458b.jpg
+6330887be78f8bc98a84e854d71f1500,fordyce spots,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6330887be78f8bc98a84e854d71f1500.jpg
+a1d96dfd1897917119021000c1f9a5af,basal cell carcinoma,bcc,True,1,6,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a1d96dfd1897917119021000c1f9a5af.jpg
+a8f9762b6db1471fb8afc442b9511ffb,mycosis fungoides,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a8f9762b6db1471fb8afc442b9511ffb.jpg
+a635c175e16ecb941617a1f263139b95,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a635c175e16ecb941617a1f263139b95.jpg
+9220d313606d63dfbcfdf77eed378706,squamous cell carcinoma,,False,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9220d313606d63dfbcfdf77eed378706.jpg
+275c30d6007c0e989da6e99f899ac20b,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/275c30d6007c0e989da6e99f899ac20b.jpg
+7f936d161d0a8a1b7c48cd5d962ef8fd,granuloma pyogenic,vasc,True,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/7f936d161d0a8a1b7c48cd5d962ef8fd.jpg
+ebcf2b50dd943c700d4e2b586fcd4425,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ebcf2b50dd943c700d4e2b586fcd4425.jpg
+b7d391980d000b2fcbca290eeb5f5259,mucous cyst,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/b7d391980d000b2fcbca290eeb5f5259.jpg
+d33328de12a115bd7bf92448b3b1226f,fordyce spots,,False,0,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d33328de12a115bd7bf92448b3b1226f.jpg
+daf718978f62033d239c595e96ad3d2c,mycosis fungoides,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/daf718978f62033d239c595e96ad3d2c.jpg
+40abd94119ad5fbeabd6ae00e30e31f7,mycosis fungoides,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/40abd94119ad5fbeabd6ae00e30e31f7.jpg
+7912ab0cf1c1a04708f78e68ebee8d34,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/7912ab0cf1c1a04708f78e68ebee8d34.jpg
+97ffa3d56134d487c288543ad391d69c,epidermal nevus,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/97ffa3d56134d487c288543ad391d69c.jpg
+11f45cfda08e482b02f52701a461e4aa,kaposi sarcoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/11f45cfda08e482b02f52701a461e4aa.jpg
+998ab155036c1e9bee491e7f41eb629b,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/998ab155036c1e9bee491e7f41eb629b.jpg
+943a5ffcd4da3122732edad290533470,melanoma,mel,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/943a5ffcd4da3122732edad290533470.jpg
+49ed416e5f1dc646ecbaf99b23b48095,basal cell carcinoma,bcc,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/49ed416e5f1dc646ecbaf99b23b48095.jpg
+d4503411ed629b1252df949d73aa92ff,prurigo nodularis,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d4503411ed629b1252df949d73aa92ff.jpg
+92f71aa41edaac6d11d0925d5ec994d9,mycosis fungoides,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/92f71aa41edaac6d11d0925d5ec994d9.jpg
+8171656ab84e8f8eb5d6b7c44642f89c,porokeratosis actinic,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/8171656ab84e8f8eb5d6b7c44642f89c.jpg
+475493f9fa81df7666624f50794dba9f,porokeratosis actinic,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/475493f9fa81df7666624f50794dba9f.jpg
+65d7f6ef4187b24c02db53515fe5f211,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/65d7f6ef4187b24c02db53515fe5f211.jpg
+bd9e71da00c67268e4fda4c56c0361c1,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/bd9e71da00c67268e4fda4c56c0361c1.jpg
+7c7e878d6ee134d0734e8e3cb04fc1ea,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/7c7e878d6ee134d0734e8e3cb04fc1ea.jpg
+849d862189a58f44a063ee6ba1a80b1b,basal cell carcinoma,bcc,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/849d862189a58f44a063ee6ba1a80b1b.jpg
+513d69c21897a5244aa85b6fa7a913aa,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/513d69c21897a5244aa85b6fa7a913aa.jpg
+78617b5fb730ea6627b7a7227f6a06e4,mycosis fungoides,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/78617b5fb730ea6627b7a7227f6a06e4.jpg
+ed74e39835213d0c79153d9dcd40b168,basal cell carcinoma,bcc,True,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ed74e39835213d0c79153d9dcd40b168.jpg
+064f39810e82e6097f9c187f003ede0a,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/064f39810e82e6097f9c187f003ede0a.jpg
+f8ec3bff30f0f39568125ed1c2d00a49,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/f8ec3bff30f0f39568125ed1c2d00a49.jpg
+7cd7825d7ff3127c85ae8be0b036c8f7,mycosis fungoides,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/7cd7825d7ff3127c85ae8be0b036c8f7.jpg
+ed884aa172df9b81c9b45d2f38eefdaa,porokeratosis actinic,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ed884aa172df9b81c9b45d2f38eefdaa.jpg
+707cbcb88cb5e11bbe3de751fbc459ef,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/707cbcb88cb5e11bbe3de751fbc459ef.jpg
+17beac6823fd7ec2303d5b030a536fca,kaposi sarcoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/17beac6823fd7ec2303d5b030a536fca.jpg
+ab4128570af871732f2fd5f986d8a4fc,kaposi sarcoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ab4128570af871732f2fd5f986d8a4fc.jpg
+2ecf3527cc84f9669aaa132a1662a5c1,prurigo nodularis,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/2ecf3527cc84f9669aaa132a1662a5c1.jpg
+d14d5a7d516cc6e2142e2da1d7bd4af1,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d14d5a7d516cc6e2142e2da1d7bd4af1.jpg
+9aced25f0da2ff491cf0da3fee0a8f3c,melanoma,mel,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9aced25f0da2ff491cf0da3fee0a8f3c.jpg
+1ab04144c59873b97ebd997839bf3960,mycosis fungoides,,False,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/1ab04144c59873b97ebd997839bf3960.jpg
+7e13446fb580d526839610d24614b93d,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/7e13446fb580d526839610d24614b93d.jpg
+6afb94915e7935b5a4b0c1cee7bde806,prurigo nodularis,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6afb94915e7935b5a4b0c1cee7bde806.jpg
+801a5e586bc2c8cd9fc5825e1cbb8570,kaposi sarcoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/801a5e586bc2c8cd9fc5825e1cbb8570.jpg
+9902aff379c7e84d797c4ea49c697137,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9902aff379c7e84d797c4ea49c697137.jpg
+859294df6ca2e49a675d48cedcdd3988,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/859294df6ca2e49a675d48cedcdd3988.jpg
+a7eb5a64037cd181a6f68af0b7b1ed02,squamous cell carcinoma,,False,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a7eb5a64037cd181a6f68af0b7b1ed02.jpg
+1093510b8b4e09034d87fb69cb047259,mycosis fungoides,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/1093510b8b4e09034d87fb69cb047259.jpg
+8d8aaf80f77278f629697ef2f93d01b5,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/8d8aaf80f77278f629697ef2f93d01b5.jpg
+d33a7aeb01b93a01a30887eb38ee19f8,basal cell carcinoma,bcc,True,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d33a7aeb01b93a01a30887eb38ee19f8.jpg
+39bef78824cddba30883954d4f12c6e0,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/39bef78824cddba30883954d4f12c6e0.jpg
+fa16733be6f59f72acb41027742cb796,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/fa16733be6f59f72acb41027742cb796.jpg
+8a556d859128eae840cd2c3650819e87,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/8a556d859128eae840cd2c3650819e87.jpg
+fbd64d85fa7bfed3ba061ca05ff90f69,melanoma,mel,True,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/fbd64d85fa7bfed3ba061ca05ff90f69.jpg
+a18693f7fc1cf91848857da05da1efb6,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a18693f7fc1cf91848857da05da1efb6.jpg
+56d32e0e33a13641ea4fd71864c1ac11,syringoma,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/56d32e0e33a13641ea4fd71864c1ac11.jpg
+2abba7fd9b90b2186d88cabefae47046,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/2abba7fd9b90b2186d88cabefae47046.jpg
+c1b162ecbd537349c8df036a7f7627dc,melanoma,mel,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c1b162ecbd537349c8df036a7f7627dc.jpg
+170ed3a3d229937e355c091bf5c75d40,kaposi sarcoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/170ed3a3d229937e355c091bf5c75d40.jpg
+e0fa8ede5c3dfb5aa5ed404899f0a176,syringoma,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e0fa8ede5c3dfb5aa5ed404899f0a176.jpg
+a9de5402ce212bd50fbc1c0484b2d7d2,basal cell carcinoma,bcc,True,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a9de5402ce212bd50fbc1c0484b2d7d2.jpg
+cae259ae5d3d8d7a5013fa60a42ccc1c,fordyce spots,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/cae259ae5d3d8d7a5013fa60a42ccc1c.jpg
+32e46d3d67fefd90a43e49f084f55349,dermatofibroma,df,True,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/32e46d3d67fefd90a43e49f084f55349.jpg
+1a0c9c273d706d38e5a25149e0a37971,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/1a0c9c273d706d38e5a25149e0a37971.jpg
+c6b6b5cddf46b913a5faecf6c3b49f05,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c6b6b5cddf46b913a5faecf6c3b49f05.jpg
+c501b9ec2440eaabab9f1e8631af31fd,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c501b9ec2440eaabab9f1e8631af31fd.jpg
+c7d17ac1386b6ba57646a4bce3c80c0f,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c7d17ac1386b6ba57646a4bce3c80c0f.jpg
+bfd62fc2abac5bf2d689b08777f061f4,granuloma pyogenic,vasc,True,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/bfd62fc2abac5bf2d689b08777f061f4.jpg
+4528171396e4b3179398eb540eeeb1ce,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/4528171396e4b3179398eb540eeeb1ce.jpg
+344cf83a64c8312aa83a952f87ede69e,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/344cf83a64c8312aa83a952f87ede69e.jpg
+5a11701ed40e5f795cfe361d8fb3263f,milia,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5a11701ed40e5f795cfe361d8fb3263f.jpg
+e56691d224675a8801af865f5233f2eb,fordyce spots,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e56691d224675a8801af865f5233f2eb.jpg
+f3fd93d48f9b56eb3f739b76bfa34963,pilar cyst,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/f3fd93d48f9b56eb3f739b76bfa34963.jpg
+3fe688434b98e1f3cdfb1deb1adc1dbc,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3fe688434b98e1f3cdfb1deb1adc1dbc.jpg
+56360bf0ef6425c00d369b503a9808e2,prurigo nodularis,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/56360bf0ef6425c00d369b503a9808e2.jpg
+4b483b15083306618d99ee1d70313ebf,mycosis fungoides,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/4b483b15083306618d99ee1d70313ebf.jpg
+74c640f21d94d59eec3ac37cebaedd2d,melanoma,mel,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/74c640f21d94d59eec3ac37cebaedd2d.jpg
+598ea613225826651424d3ed17e8c16f,syringoma,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/598ea613225826651424d3ed17e8c16f.jpg
+6d9d3d6ab99f09c25d9c2042b303d167,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6d9d3d6ab99f09c25d9c2042b303d167.jpg
+473f3594b1a24ac3109f2ace980b2953,mycosis fungoides,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/473f3594b1a24ac3109f2ace980b2953.jpg
+02b1a2a60d2b3b6b2e5d15d1f48eab33,basal cell carcinoma,bcc,True,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/02b1a2a60d2b3b6b2e5d15d1f48eab33.jpg
+13c8455096abc7427eeba56c81c7a54c,mycosis fungoides,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/13c8455096abc7427eeba56c81c7a54c.jpg
+37c8b1a9a0d0f0419933113610dbd896,syringoma,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/37c8b1a9a0d0f0419933113610dbd896.jpg
+ba6a550800e5e9d8b9e68498c6547f4f,porokeratosis of mibelli,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ba6a550800e5e9d8b9e68498c6547f4f.jpg
+ba6f667d66b32df3a4185658738f9ca7,prurigo nodularis,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ba6f667d66b32df3a4185658738f9ca7.jpg
+52514f7abd18bb524279c10943916512,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/52514f7abd18bb524279c10943916512.jpg
+399d923af5d3a27f638f0292ca0c3d7f,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/399d923af5d3a27f638f0292ca0c3d7f.jpg
+7be26796f21c02ac4fd9be079717da0b,milia,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/7be26796f21c02ac4fd9be079717da0b.jpg
+440e2f8d1bccd9ecfc711b4bad8af5e4,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/440e2f8d1bccd9ecfc711b4bad8af5e4.jpg
+367ce66759a68a87fca6240f8fc324ce,porokeratosis of mibelli,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/367ce66759a68a87fca6240f8fc324ce.jpg
+89127ec79892859f64bab57ac7cddb27,lymphangioma,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/89127ec79892859f64bab57ac7cddb27.jpg
+ac6c6b189299da4e34f8c35a1b92438c,prurigo nodularis,,False,0,6,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ac6c6b189299da4e34f8c35a1b92438c.jpg
+43e04130cc95d9e735a37265decf2636,actinic keratosis,akiec,True,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/43e04130cc95d9e735a37265decf2636.jpg
+e82cda3eeecc9ba74ba226cc1f8efc38,basal cell carcinoma,bcc,True,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e82cda3eeecc9ba74ba226cc1f8efc38.jpg
+9f0676a940a76b88f8aaf161bf2a311d,porokeratosis actinic,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9f0676a940a76b88f8aaf161bf2a311d.jpg
+a692f9e50332fee030b43b9f03d854d0,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a692f9e50332fee030b43b9f03d854d0.jpg
+4ce32e8037b89cb9583f5b0abab6165a,syringoma,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/4ce32e8037b89cb9583f5b0abab6165a.jpg
+c194978ce025c8b827df395ea10ae20e,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c194978ce025c8b827df395ea10ae20e.jpg
+52febf5b7413bb8b3210667f2356f4a0,telangiectases,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/52febf5b7413bb8b3210667f2356f4a0.jpg
+ecdcd89dda8fa5b30706532fb49f315c,melanoma,mel,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ecdcd89dda8fa5b30706532fb49f315c.jpg
+f31a5c7d32b7b4479739bff76a23e8e4,melanoma,mel,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/f31a5c7d32b7b4479739bff76a23e8e4.jpg
+04b696bbd93e3304705a27e8f9ffb92a,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/04b696bbd93e3304705a27e8f9ffb92a.jpg
+056a9a4fca15486be30ca4c845526b6b,actinic keratosis,akiec,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/056a9a4fca15486be30ca4c845526b6b.jpg
+4e7f1251e17184621d52f441c4acc44d,mycosis fungoides,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/4e7f1251e17184621d52f441c4acc44d.jpg
+274fcc8858e2524666aac80c117c1eae,mycosis fungoides,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/274fcc8858e2524666aac80c117c1eae.jpg
+a5b50849f0cf2c01a8c4d9783915ac66,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a5b50849f0cf2c01a8c4d9783915ac66.jpg
+9371b89247ec4e39c05760c2ccaef840,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9371b89247ec4e39c05760c2ccaef840.jpg
+c819e82dc15ddf2d0ceb08515f303123,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c819e82dc15ddf2d0ceb08515f303123.jpg
+d7d7980b1fd4fbaf3e14ecfd48c98bdf,actinic keratosis,akiec,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d7d7980b1fd4fbaf3e14ecfd48c98bdf.jpg
+af2a68fe083b47f59589f2096043aa39,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/af2a68fe083b47f59589f2096043aa39.jpg
+625e1e2bb005de584472d572f92b3dba,mycosis fungoides,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/625e1e2bb005de584472d572f92b3dba.jpg
+a029d1da1db8341949fd61300b4f29f1,granuloma pyogenic,vasc,True,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a029d1da1db8341949fd61300b4f29f1.jpg
+b5ecdd2f21d96ad2230e49025ba084cc,syringoma,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/b5ecdd2f21d96ad2230e49025ba084cc.jpg
+063e8484c60d38b357b37f20054a32c7,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/063e8484c60d38b357b37f20054a32c7.jpg
+1a35013a76f6404b2d1d28d1d76fb149,naevus comedonicus,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/1a35013a76f6404b2d1d28d1d76fb149.jpg
+dfc849919c7f749a42f6059f927eb82f,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/dfc849919c7f749a42f6059f927eb82f.jpg
+e28cbb701b1b2ff727c3c7aba01fe6ff,melanoma,mel,True,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e28cbb701b1b2ff727c3c7aba01fe6ff.jpg
+3a94ec88b1b1ef09ff93f7d5f619d879,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3a94ec88b1b1ef09ff93f7d5f619d879.jpg
+b3fe1abd1c56355361aec80ed8eec4cb,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/b3fe1abd1c56355361aec80ed8eec4cb.jpg
+4caae357b8c7b4bc6085936bbaa10740,actinic keratosis,akiec,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/4caae357b8c7b4bc6085936bbaa10740.jpg
+7b89609b6eedbb812c8effaee7d55faa,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/7b89609b6eedbb812c8effaee7d55faa.jpg
+1dbde15208dce78fe95468e229a81363,epidermal nevus,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/1dbde15208dce78fe95468e229a81363.jpg
+9c505985a3ac619b4562e20e8d1b2933,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9c505985a3ac619b4562e20e8d1b2933.jpg
+ffffdecd2ded614ecd1f27a3fe919674,lymphangioma,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ffffdecd2ded614ecd1f27a3fe919674.jpg
+7e22a35412a75264ac650b0a57f2c680,pilar cyst,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/7e22a35412a75264ac650b0a57f2c680.jpg
+6dad65663b55304857ab5a0c078e7925,milia,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6dad65663b55304857ab5a0c078e7925.jpg
+37d5efb3f304b6bd0472dde58bd78b5a,fordyce spots,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/37d5efb3f304b6bd0472dde58bd78b5a.jpg
+f563de4c84fed5c664de85aa37d72f16,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/f563de4c84fed5c664de85aa37d72f16.jpg
+86cb01dc3d10fc2b634d4cd0c0245b8f,pilar cyst,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/86cb01dc3d10fc2b634d4cd0c0245b8f.jpg
+109ac254a9dfbe1f7ed3308081480697,granuloma pyogenic,vasc,True,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/109ac254a9dfbe1f7ed3308081480697.jpg
+6d589d145a183c5642047b1529b5e959,granuloma pyogenic,vasc,True,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6d589d145a183c5642047b1529b5e959.jpg
+73f6bb99f5a3280e79f43434310626f3,pilar cyst,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/73f6bb99f5a3280e79f43434310626f3.jpg
+d285b21fff5ae6aa95600e1c9064b8f8,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d285b21fff5ae6aa95600e1c9064b8f8.jpg
+bd64e4906674b26d4d5e58e36a39a861,kaposi sarcoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/bd64e4906674b26d4d5e58e36a39a861.jpg
+7aa128d60de3bc2ab010d87cf3bd6ad7,basal cell carcinoma,bcc,True,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/7aa128d60de3bc2ab010d87cf3bd6ad7.jpg
+1d56b7d688b6b276893107a6bdb93bba,melanoma,mel,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/1d56b7d688b6b276893107a6bdb93bba.jpg
+1ccb08e821f643e145b41348753f0e95,prurigo nodularis,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/1ccb08e821f643e145b41348753f0e95.jpg
+55988379a2123b293d249070de266a08,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/55988379a2123b293d249070de266a08.jpg
+2311fe11163e4e84336c53eefb5e24d7,melanoma,mel,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/2311fe11163e4e84336c53eefb5e24d7.jpg
+79aaed87b0076030d5e6893bff164476,basal cell carcinoma,bcc,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/79aaed87b0076030d5e6893bff164476.jpg
+e0674b69da176c57feada6db80a6af09,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e0674b69da176c57feada6db80a6af09.jpg
+70a8a40f55e900e60a42054326f62e28,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/70a8a40f55e900e60a42054326f62e28.jpg
+4914fa9dae16b9762acae30d0349ad85,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/4914fa9dae16b9762acae30d0349ad85.jpg
+e126e650c6bde870d5985457d54ffd0a,syringoma,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e126e650c6bde870d5985457d54ffd0a.jpg
+64600b031d4789a7bb7a074e8a66c0cc,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/64600b031d4789a7bb7a074e8a66c0cc.jpg
+4304199921ec391c01cbd147cc2e59a8,prurigo nodularis,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/4304199921ec391c01cbd147cc2e59a8.jpg
+b9ddf5dbd6257c786e13658934c56ac6,melanoma,mel,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/b9ddf5dbd6257c786e13658934c56ac6.jpg
+b979613b362ad5e800ccd380ac29b8fe,squamous cell carcinoma,,False,1,6,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/b979613b362ad5e800ccd380ac29b8fe.jpg
+ae40c3cfca9899067d0e75465586cf97,melanoma,mel,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ae40c3cfca9899067d0e75465586cf97.jpg
+3db45506b78666259893065a9810913f,syringoma,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3db45506b78666259893065a9810913f.jpg
+7fee240e593bc169ff92d5ef2247a630,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/7fee240e593bc169ff92d5ef2247a630.jpg
+c6e41ac2c8552505d795c4efda0869d6,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c6e41ac2c8552505d795c4efda0869d6.jpg
+c18c5c539fc4340dbddb542e8fc6cf8d,pilar cyst,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c18c5c539fc4340dbddb542e8fc6cf8d.jpg
+09a75e2a4e9bbc303e6e0cb3e16a32d8,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/09a75e2a4e9bbc303e6e0cb3e16a32d8.jpg
+d43b671a4e8df49753fe28c336acd243,granuloma pyogenic,vasc,True,0,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d43b671a4e8df49753fe28c336acd243.jpg
+28b6d5c8f25acf6ddf93bf72fe7844d0,kaposi sarcoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/28b6d5c8f25acf6ddf93bf72fe7844d0.jpg
+8d0d9724e46caa4b82829e70e672fd1f,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/8d0d9724e46caa4b82829e70e672fd1f.jpg
+a57cce5e02560bc8ec878ef7a2f783d2,squamous cell carcinoma,,False,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a57cce5e02560bc8ec878ef7a2f783d2.jpg
+e7bf56ec841d114d61ff4ffdc722751f,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e7bf56ec841d114d61ff4ffdc722751f.jpg
+634f0aff345685a590ca9d08c8b266ba,mycosis fungoides,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/634f0aff345685a590ca9d08c8b266ba.jpg
+e927c81f6b508269c83350184f124a2d,mycosis fungoides,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e927c81f6b508269c83350184f124a2d.jpg
+8dff4409431ca7a83a108fa35ec2959d,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/8dff4409431ca7a83a108fa35ec2959d.jpg
+a419dce4df68dcdc28d5f046d31d86c9,prurigo nodularis,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a419dce4df68dcdc28d5f046d31d86c9.jpg
+3fdf77cfbb7bd9ecab1c8ac104dbe74e,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3fdf77cfbb7bd9ecab1c8ac104dbe74e.jpg
+68daecb39b330760c4faddc47e842c77,actinic keratosis,akiec,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/68daecb39b330760c4faddc47e842c77.jpg
+5fb6e34e0898bdd2bd736c7db0d2a0f0,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5fb6e34e0898bdd2bd736c7db0d2a0f0.jpg
+99ed7ad5cc8a9bcec0ccb323942ab68f,mycosis fungoides,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/99ed7ad5cc8a9bcec0ccb323942ab68f.jpg
+3f014488acf61087ab152f8dc5fac8b3,melanoma,mel,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3f014488acf61087ab152f8dc5fac8b3.jpg
+26ad865bcdc627dfa0dc2e419252a0ed,melanoma,mel,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/26ad865bcdc627dfa0dc2e419252a0ed.jpg
+593c544bf75684c898826405ab9b3971,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/593c544bf75684c898826405ab9b3971.jpg
+4ccb6a341928c32e6bdba870cdf57e25,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/4ccb6a341928c32e6bdba870cdf57e25.jpg
+96e320998184af49bfc791c8f1b0e174,melanoma,mel,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/96e320998184af49bfc791c8f1b0e174.jpg
+8e93632358a1490fa191121b3fcddc98,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/8e93632358a1490fa191121b3fcddc98.jpg
+3e4a274cdc0acb42a64dffa7b034a9cf,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/3e4a274cdc0acb42a64dffa7b034a9cf.jpg
+09ea1633ac8b4551f06b7d1f1346a921,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/09ea1633ac8b4551f06b7d1f1346a921.jpg
+cc333f3db2fe35e5216df327d861c39b,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/cc333f3db2fe35e5216df327d861c39b.jpg
+a547512f7d10ba636eb51adbc59ece5a,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a547512f7d10ba636eb51adbc59ece5a.jpg
+658a7441448655ad189b84645fdef0ac,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/658a7441448655ad189b84645fdef0ac.jpg
+4981320ef16be15730f7fce6207c9f88,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/4981320ef16be15730f7fce6207c9f88.jpg
+1ac32fd4d37811f356201fc9a5d42ee6,porokeratosis of mibelli,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/1ac32fd4d37811f356201fc9a5d42ee6.jpg
+70758a12b61186edea167fbcf51c7598,melanoma,mel,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/70758a12b61186edea167fbcf51c7598.jpg
+c4019e6a8693ad04c1df4949518aaf2d,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c4019e6a8693ad04c1df4949518aaf2d.jpg
+76a5da87f72f5712243ff4bcf52337b6,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/76a5da87f72f5712243ff4bcf52337b6.jpg
+354d48d77af6c34074d60405e9355aab,squamous cell carcinoma,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/354d48d77af6c34074d60405e9355aab.jpg
+9e41dfef88af0d8e29fddd91da1f4c5a,telangiectases,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9e41dfef88af0d8e29fddd91da1f4c5a.jpg
+8c2d0eae8d6a28c6447947de236648dc,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/8c2d0eae8d6a28c6447947de236648dc.jpg
+8342209d734a75f169dff1ce216bcf51,naevus comedonicus,,False,0,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/8342209d734a75f169dff1ce216bcf51.jpg
+e45f82fff18db54afa157aa70b394184,porokeratosis actinic,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e45f82fff18db54afa157aa70b394184.jpg
+002f4ec0b620339d58ccfa26c4268584,syringoma,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/002f4ec0b620339d58ccfa26c4268584.jpg
+fb11cc09b9df6abad072d5e45f2d45c5,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/fb11cc09b9df6abad072d5e45f2d45c5.jpg
+506a26b96d7d1b6a495c552f3ef201e4,kaposi sarcoma,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/506a26b96d7d1b6a495c552f3ef201e4.jpg
+558b6378ac18ecc0c35d6b33e073d1d2,mycosis fungoides,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/558b6378ac18ecc0c35d6b33e073d1d2.jpg
+a62d1c8fca6b75b37e0858250b21dc71,fordyce spots,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a62d1c8fca6b75b37e0858250b21dc71.jpg
+93aeefa9aeed0a5bac85e14f4bd7ace8,kaposi sarcoma,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/93aeefa9aeed0a5bac85e14f4bd7ace8.jpg
+e8e9c70e1fc03c9f924724b5c8bebae9,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e8e9c70e1fc03c9f924724b5c8bebae9.jpg
+1e743a818cf4d2719779df609ad8e17c,syringoma,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/1e743a818cf4d2719779df609ad8e17c.jpg
+f5585807a21c71476948e6ad3f98cf82,squamous cell carcinoma,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/f5585807a21c71476948e6ad3f98cf82.jpg
+60f79f88cbb999246aea835979d1c1db,melanoma,mel,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/60f79f88cbb999246aea835979d1c1db.jpg
+93f102c65b21b9f259b247d1b10feda4,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/93f102c65b21b9f259b247d1b10feda4.jpg
+82df2ce5fa68bd6f037f185e37003e31,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/82df2ce5fa68bd6f037f185e37003e31.jpg
+aff8f8833189c8c6fff40c65f441f37f,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/aff8f8833189c8c6fff40c65f441f37f.jpg
+67de8c6b48d080d216e000a2d970645b,basal cell carcinoma,bcc,True,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/67de8c6b48d080d216e000a2d970645b.jpg
+62e2bb9f7a023511b7a064faca724db7,kaposi sarcoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/62e2bb9f7a023511b7a064faca724db7.jpg
+ca23070ee79e5620606e98f44468e240,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ca23070ee79e5620606e98f44468e240.jpg
+6f620dfd0f069172bfecfc3effc10865,porokeratosis of mibelli,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6f620dfd0f069172bfecfc3effc10865.jpg
+4442aec61aba4663d4810c0786ed86c8,basal cell carcinoma,bcc,True,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/4442aec61aba4663d4810c0786ed86c8.jpg
+074012eb77f3f0d6d3b4c9a0991c3575,syringoma,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/074012eb77f3f0d6d3b4c9a0991c3575.jpg
+437159c605260bdd079af230566af291,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/437159c605260bdd079af230566af291.jpg
+30559e9ff81800fcc4e2819d89988b88,melanoma,mel,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/30559e9ff81800fcc4e2819d89988b88.jpg
+6c770bbf5b1394537ba9cb4c16050fe4,pilar cyst,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/6c770bbf5b1394537ba9cb4c16050fe4.jpg
+1ed53774dfae21b81495cab1d16f1149,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/1ed53774dfae21b81495cab1d16f1149.jpg
+a036718d77f4a4339b2aaf15e2087fe0,squamous cell carcinoma,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a036718d77f4a4339b2aaf15e2087fe0.jpg
+65f7b7df48effe3ad7238404ca5318ce,melanoma,mel,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/65f7b7df48effe3ad7238404ca5318ce.jpg
+7e26fd08ff4581a71e16e158696fe5d9,telangiectases,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/7e26fd08ff4581a71e16e158696fe5d9.jpg
+54062cedd5bf0e41f3c95feba2bb0373,squamous cell carcinoma,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/54062cedd5bf0e41f3c95feba2bb0373.jpg
+ac684a3d2464ae0fba4d90e4f898875d,mycosis fungoides,,False,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ac684a3d2464ae0fba4d90e4f898875d.jpg
+5fd08f80678489c7d5d33dce74800b57,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5fd08f80678489c7d5d33dce74800b57.jpg
+0a102c96d763d98ab7eec9efd5a38d79,squamous cell carcinoma,,False,1,6,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/0a102c96d763d98ab7eec9efd5a38d79.jpg
+860ce6a4951e059da943592a29882f4a,mycosis fungoides,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/860ce6a4951e059da943592a29882f4a.jpg
+e894e98ec3b149d53b202e1cef0fa9ad,melanoma,mel,True,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e894e98ec3b149d53b202e1cef0fa9ad.jpg
+bef06bdd8c19ecbcc0d6c5598878ffae,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/bef06bdd8c19ecbcc0d6c5598878ffae.jpg
+966ee4e919b56e4275755f9ec9cfc676,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/966ee4e919b56e4275755f9ec9cfc676.jpg
+a8d1b8f97efb9cebccd244b212d77f28,squamous cell carcinoma,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a8d1b8f97efb9cebccd244b212d77f28.jpg
+250e8552aca769e9e33e753f50423bda,basal cell carcinoma,bcc,True,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/250e8552aca769e9e33e753f50423bda.jpg
+747739be8bd7bc8a2bfa9fd7abf2c2ab,kaposi sarcoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/747739be8bd7bc8a2bfa9fd7abf2c2ab.jpg
+34d86d197c94da16308113b2665ee004,mycosis fungoides,,False,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/34d86d197c94da16308113b2665ee004.jpg
+0f7677df2ecf265c1ae1737d75f2c552,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/0f7677df2ecf265c1ae1737d75f2c552.jpg
+1ea3a50525669e266c9f09165c2807f4,syringoma,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/1ea3a50525669e266c9f09165c2807f4.jpg
+4695bfda5557fa0aaae6e81d4492e0a5,melanoma,mel,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/4695bfda5557fa0aaae6e81d4492e0a5.jpg
+b0ba55ed5bc9eaa4ff35911a0d8d4ecc,lymphangioma,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/b0ba55ed5bc9eaa4ff35911a0d8d4ecc.jpg
+971093da60aa32fb757203a3f2b76d45,porokeratosis actinic,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/971093da60aa32fb757203a3f2b76d45.jpg
+04ec9f7ab6dd2bde77c7f5178d705108,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/04ec9f7ab6dd2bde77c7f5178d705108.jpg
+d488137e7977288d23f2b3eaf415c5b1,pilar cyst,,False,0,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d488137e7977288d23f2b3eaf415c5b1.jpg
+ee71a2faae114b91878f7460a0ce9d6f,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ee71a2faae114b91878f7460a0ce9d6f.jpg
+76c6ff58a8babae647dcc37ea074939d,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/76c6ff58a8babae647dcc37ea074939d.jpg
+b25ac7509e6fddb84e73f42029bc413b,squamous cell carcinoma,,False,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/b25ac7509e6fddb84e73f42029bc413b.jpg
+1899a650833c9dce36fe8d7da87b2755,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/1899a650833c9dce36fe8d7da87b2755.jpg
+9b2fe3b3de504d9bb0a092d87e09df30,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9b2fe3b3de504d9bb0a092d87e09df30.jpg
+ff5fbdbf0d3221c3ba5628b50fc0aa41,melanoma,mel,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ff5fbdbf0d3221c3ba5628b50fc0aa41.jpg
+46fce21d4875d0f6dbeeea088c809647,mycosis fungoides,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/46fce21d4875d0f6dbeeea088c809647.jpg
+14c1d65a2ad46d5efc6ad714224483ee,squamous cell carcinoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/14c1d65a2ad46d5efc6ad714224483ee.jpg
+89508c40baf2fe208ee49201f9eee41c,squamous cell carcinoma,,False,1,1,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/89508c40baf2fe208ee49201f9eee41c.jpg
+1cec704fa6d717be0817b714681fb09f,fordyce spots,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/1cec704fa6d717be0817b714681fb09f.jpg
+f23969dd796272131ecc65dd5d8cd499,syringoma,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/f23969dd796272131ecc65dd5d8cd499.jpg
+104f094844042867d1f83accc940645c,porokeratosis actinic,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/104f094844042867d1f83accc940645c.jpg
+9d6fc0774c68a7caec5d86148bcba524,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9d6fc0774c68a7caec5d86148bcba524.jpg
+0cbdf45e52b3137a785cc575e8b4bb53,mycosis fungoides,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/0cbdf45e52b3137a785cc575e8b4bb53.jpg
+23b55a045c5f88159ce54f69df645c5f,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/23b55a045c5f88159ce54f69df645c5f.jpg
+59fed3f27ebb81c0be581f47a33d4e65,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/59fed3f27ebb81c0be581f47a33d4e65.jpg
+a3b979dc226529d318f5dae79f5548fb,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/a3b979dc226529d318f5dae79f5548fb.jpg
+9796b293f46f9765176bb3740b130771,kaposi sarcoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9796b293f46f9765176bb3740b130771.jpg
+2d9ebe9cb6f414ec647c136fa3cab203,granuloma pyogenic,vasc,True,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/2d9ebe9cb6f414ec647c136fa3cab203.jpg
+da967a336c8f7a8a8f0ee71ecc61a7cb,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/da967a336c8f7a8a8f0ee71ecc61a7cb.jpg
+15ed87fbe8626bffb60e599d3aedb104,mycosis fungoides,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/15ed87fbe8626bffb60e599d3aedb104.jpg
+f6d7af6720e60c1c2e304e924c8fa766,actinic keratosis,akiec,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/f6d7af6720e60c1c2e304e924c8fa766.jpg
+b3d94ddf1388ed3894ad18ea3fefc880,melanoma,mel,True,1,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/b3d94ddf1388ed3894ad18ea3fefc880.jpg
+ff3f459d66759bdb973f4af8dd17a6f3,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/ff3f459d66759bdb973f4af8dd17a6f3.jpg
+e433c638effeb97a769362917b7827d0,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e433c638effeb97a769362917b7827d0.jpg
+e2d0f7a666d346a7f149185b23a42483,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/e2d0f7a666d346a7f149185b23a42483.jpg
+80602e43414e592443aee9e67fcca5c7,melanoma,mel,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/80602e43414e592443aee9e67fcca5c7.jpg
+457d826700dd1b23a848b1885d41bd67,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/457d826700dd1b23a848b1885d41bd67.jpg
+db6590971625b0e98971f449b4ed6ee7,melanoma,mel,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/db6590971625b0e98971f449b4ed6ee7.jpg
+d53296d308e53f866a173a0d21578a80,telangiectases,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d53296d308e53f866a173a0d21578a80.jpg
+0b41063e0936042b8d3f4f0ddd780e7f,prurigo nodularis,,False,0,5,V-VI,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/0b41063e0936042b8d3f4f0ddd780e7f.jpg
+9ee17127331be5b1c1f2bdea846ee60f,melanoma,mel,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9ee17127331be5b1c1f2bdea846ee60f.jpg
+543017d891174b7fe9443a4dfa537410,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/543017d891174b7fe9443a4dfa537410.jpg
+73850da74e36edc89fc7536763f22b4d,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/73850da74e36edc89fc7536763f22b4d.jpg
+1997f41adb38d92f1f3c60a0f75dbd11,kaposi sarcoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/1997f41adb38d92f1f3c60a0f75dbd11.jpg
+23315f67b17b14d1b3c17ea6c157b258,porokeratosis actinic,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/23315f67b17b14d1b3c17ea6c157b258.jpg
+30b3bb79b3d16b45ec095a91cd9c32ee,melanoma,mel,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/30b3bb79b3d16b45ec095a91cd9c32ee.jpg
+10cbd07a7f2e658a27f31eac2ae17269,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/10cbd07a7f2e658a27f31eac2ae17269.jpg
+c1fcf5b167a0bdcb3c1eba9ecab76ae7,kaposi sarcoma,,False,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c1fcf5b167a0bdcb3c1eba9ecab76ae7.jpg
+d7c15764c5a698f47809c97f8836d442,squamous cell carcinoma,,False,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/d7c15764c5a698f47809c97f8836d442.jpg
+2bceb0364ef64fe3ef5236db2cfbe02a,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/2bceb0364ef64fe3ef5236db2cfbe02a.jpg
+29818f25971da35c87e40384c78a653d,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/29818f25971da35c87e40384c78a653d.jpg
+9e04114cdc878efb72211714ec160c37,prurigo nodularis,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/9e04114cdc878efb72211714ec160c37.jpg
+cb9baa2c3e0255370714b9736e24d3a6,basal cell carcinoma,bcc,True,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/cb9baa2c3e0255370714b9736e24d3a6.jpg
+0747ac3f4dfd97b2d4e35d6b28014021,mucous cyst,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/0747ac3f4dfd97b2d4e35d6b28014021.jpg
+62937c4f9dee8bb50d1f15dd5dbf7545,prurigo nodularis,,False,0,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/62937c4f9dee8bb50d1f15dd5dbf7545.jpg
+bbfdf1fe7e2faf6d7ccc9a50bfd5a40f,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/bbfdf1fe7e2faf6d7ccc9a50bfd5a40f.jpg
+fb89d4fa5b5c3696f327d14ee041942c,melanoma,mel,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/fb89d4fa5b5c3696f327d14ee041942c.jpg
+08a95993fb93e265c4120e9ad88cc326,basal cell carcinoma,bcc,True,1,2,I-II,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/08a95993fb93e265c4120e9ad88cc326.jpg
+b5fa137ead5d2d13313ff126e3e255c2,kaposi sarcoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/b5fa137ead5d2d13313ff126e3e255c2.jpg
+c558af11b54f8c7789a2a0b0bff1826f,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/c558af11b54f8c7789a2a0b0bff1826f.jpg
+67779d244d362f8c4f089a5b4d4fc989,squamous cell carcinoma,,False,1,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/67779d244d362f8c4f089a5b4d4fc989.jpg
+8eb074ec464733f3a583af942fee9a14,prurigo nodularis,,False,0,4,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/8eb074ec464733f3a583af942fee9a14.jpg
+218ea232ca4b0255a395886ee86cbada,basal cell carcinoma,bcc,True,1,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/218ea232ca4b0255a395886ee86cbada.jpg
+5807f27e6324eb4884a8ede5aa1cc9ba,porokeratosis actinic,,False,0,3,III-IV,/Users/jinn/Downloads/ml_proj/fitzpatrick17k_images/5807f27e6324eb4884a8ede5aa1cc9ba.jpg
