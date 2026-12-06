@@ -59,7 +59,7 @@ The images are not included in this repo.
 
 ## Trained models
 
-The three trained models are attached to the [v1.0 release](https://github.com/jinn2024S/mlproj_final/releases/tag/v1.0). Download each file and put it here:
+The three trained models are attached to the [v1.0 release](https://github.com/jinn2024S/mlproj_final/releases/tag/v1_final). Download each file and put it here:
 
 ```
 runs/seed1/best_model.pt
@@ -110,3 +110,6 @@ All results are saved in `runs/`. `seedN` means `seed1`, `seed2`, and `seed3`.
 | `fitzpatrick_results.csv` | results for each model, photo set, and skin group |
 | `fitzpatrick_summary.csv` | the same, averaged over the 3 models |
 | `fitzpatrick_gap.csv` | the lighter-minus-darker sensitivity gap, with its 95% range |
+
+# Declaration of LLM usage
+Generative AI was used to explain, debug, draft, and edit the project code.
